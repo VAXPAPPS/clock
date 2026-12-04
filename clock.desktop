@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Clock
+Comment=World Clock, Alarms, Stopwatch, and Timers for VAXP OS
+Exec=clock
+Icon=preferences-system-time
+Terminal=false
+Type=Application
+Categories=Utility;Clock;
+StartupWMClass=org.vaxp.clock
+
