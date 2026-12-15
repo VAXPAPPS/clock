@@ -1,0 +1,140 @@
+# VAXP Clock — tr_TR
+msgid ""
+msgstr ""
+"Project-Id-Version: clock 0.1.0\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Clock"
+msgstr "Saat"
+
+msgid "VAXP Clock — Alarm"
+msgstr "VAXP Saat — Alarm"
+
+msgid "File"
+msgstr "Dosya"
+
+msgid "Add City / Alarm..."
+msgstr "Şehir / Alarm ekle..."
+
+msgid "Edit Mode"
+msgstr "Düzenleme Modu"
+
+msgid "Quit"
+msgstr "Çıkış"
+
+msgid "View"
+msgstr "Görünüm"
+
+msgid "World Clock"
+msgstr "Dünya Saati"
+
+msgid "Alarms"
+msgstr "Alarmlar"
+
+msgid "Stopwatch"
+msgstr "Kronometre"
+
+msgid "Timers"
+msgstr "Zamanlayıcılar"
+
+msgid "Theme: System"
+msgstr "Tema: Sistem"
+
+msgid "Theme: Light"
+msgstr "Tema: Açık"
+
+msgid "Theme: Dark"
+msgstr "Tema: Koyu"
+
+msgid "Theme: Live Monet"
+msgstr "Tema: Canlı Monet"
+
+msgid "Wake Up"
+msgstr "Uyanma"
+
+msgid "Weekdays"
+msgstr "Hafta içi"
+
+msgid "Standup"
+msgstr "Sabah Toplantısı"
+
+msgid "Mon–Fri"
+msgstr "Pzt–Cum"
+
+msgid "Wind Down"
+msgstr "Dinlenme"
+
+msgid "Every day"
+msgstr "Her gün"
+
+msgid "Edit"
+msgstr "Düzenle"
+
+msgid "Done"
+msgstr "Bitti"
+
+msgid "Add City to World Clock"
+msgstr "Dünya Saatine Şehir Ekle"
+
+msgid "Stop Alarm"
+msgstr "Alarmı Durdur"
+
+msgid "Alarm Ringing — "
+msgstr "Alarm Çalıyor — "
+
+msgid "Alarm name..."
+msgstr "Alarm adı..."
+
+msgid "Save Alarm"
+msgstr "Alarmı Kaydet"
+
+msgid "AM"
+msgstr "ÖÖ"
+
+msgid "PM"
+msgstr "ÖS"
+
+msgid "Click any box to type exact time, or scroll with mouse wheel"
+msgstr "Tam saati yazmak için herhangi bir kutuya tıklayın veya fare tekerleğiyle kaydırın"
+
+msgid "Lap"
+msgstr "Tur"
+
+msgid "Reset"
+msgstr "Sıfırla"
+
+msgid "Stop"
+msgstr "Durdur"
+
+msgid "Start"
+msgstr "Başlat"
+
+msgid "Laps"
+msgstr "Turlar"
+
+msgid "Press Start and tap Lap to record splits"
+msgstr "Ara süreleri kaydetmek için Başlat'a basın ve Tur'a dokunun"
+
+msgid "Lap "
+msgstr "Tur "
+
+msgid "Time's Up!"
+msgstr "Süre Doldu!"
+
+msgid "Ends at "
+msgstr "Bitiş: "
+
+msgid "Ready"
+msgstr "Hazır"
+
+msgid "Custom"
+msgstr "Özel"
+
+msgid "Set Timer"
+msgstr "Zamanlayıcıyı Ayarla"
+
+msgid "Pause"
+msgstr "Duraklat"

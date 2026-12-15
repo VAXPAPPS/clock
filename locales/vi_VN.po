@@ -1,0 +1,140 @@
+# VAXP Clock — vi_VN
+msgid ""
+msgstr ""
+"Project-Id-Version: clock 0.1.0\n"
+"Language: vi_VN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Clock"
+msgstr "Đồng hồ"
+
+msgid "VAXP Clock — Alarm"
+msgstr "VAXP Đồng hồ — Báo thức"
+
+msgid "File"
+msgstr "Tệp"
+
+msgid "Add City / Alarm..."
+msgstr "Thêm thành phố / báo thức..."
+
+msgid "Edit Mode"
+msgstr "Chế độ chỉnh sửa"
+
+msgid "Quit"
+msgstr "Thoát"
+
+msgid "View"
+msgstr "Xem"
+
+msgid "World Clock"
+msgstr "Giờ thế giới"
+
+msgid "Alarms"
+msgstr "Báo thức"
+
+msgid "Stopwatch"
+msgstr "Bấm giờ"
+
+msgid "Timers"
+msgstr "Hẹn giờ"
+
+msgid "Theme: System"
+msgstr "Giao diện: Hệ thống"
+
+msgid "Theme: Light"
+msgstr "Giao diện: Sáng"
+
+msgid "Theme: Dark"
+msgstr "Giao diện: Tối"
+
+msgid "Theme: Live Monet"
+msgstr "Giao diện: Live Monet"
+
+msgid "Wake Up"
+msgstr "Thức dậy"
+
+msgid "Weekdays"
+msgstr "Ngày trong tuần"
+
+msgid "Standup"
+msgstr "Họp sáng"
+
+msgid "Mon–Fri"
+msgstr "T2–T6"
+
+msgid "Wind Down"
+msgstr "Thư giãn"
+
+msgid "Every day"
+msgstr "Hàng ngày"
+
+msgid "Edit"
+msgstr "Sửa"
+
+msgid "Done"
+msgstr "Xong"
+
+msgid "Add City to World Clock"
+msgstr "Thêm thành phố vào giờ thế giới"
+
+msgid "Stop Alarm"
+msgstr "Tắt báo thức"
+
+msgid "Alarm Ringing — "
+msgstr "Báo thức đang reo — "
+
+msgid "Alarm name..."
+msgstr "Tên báo thức..."
+
+msgid "Save Alarm"
+msgstr "Lưu báo thức"
+
+msgid "AM"
+msgstr "SA"
+
+msgid "PM"
+msgstr "CH"
+
+msgid "Click any box to type exact time, or scroll with mouse wheel"
+msgstr "Nhấp vào bất kỳ ô nào để nhập thời gian chính xác hoặc cuộn bằng con lăn chuột"
+
+msgid "Lap"
+msgstr "Vòng"
+
+msgid "Reset"
+msgstr "Đặt lại"
+
+msgid "Stop"
+msgstr "Dừng"
+
+msgid "Start"
+msgstr "Bắt đầu"
+
+msgid "Laps"
+msgstr "Các vòng"
+
+msgid "Press Start and tap Lap to record splits"
+msgstr "Nhấn Bắt đầu và chạm Vòng để ghi lại thời gian"
+
+msgid "Lap "
+msgstr "Vòng "
+
+msgid "Time's Up!"
+msgstr "Hết giờ!"
+
+msgid "Ends at "
+msgstr "Kết thúc lúc "
+
+msgid "Ready"
+msgstr "Sẵn sàng"
+
+msgid "Custom"
+msgstr "Tùy chỉnh"
+
+msgid "Set Timer"
+msgstr "Đặt hẹn giờ"
+
+msgid "Pause"
+msgstr "Tạm dừng"

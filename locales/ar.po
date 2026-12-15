@@ -1,0 +1,148 @@
+# VAXP Clock — Arabic Translation (ar)
+msgid ""
+msgstr ""
+"Project-Id-Version: clock 0.1.0\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+
+# Application & Window
+msgid "Clock"
+msgstr "الساعة"
+
+msgid "VAXP Clock — Alarm"
+msgstr "ساعة VAXP — منبه"
+
+# Global Menu
+msgid "File"
+msgstr "ملف"
+
+msgid "Add City / Alarm..."
+msgstr "إضافة مدينة / منبه..."
+
+msgid "Edit Mode"
+msgstr "وضع التحرير"
+
+msgid "Quit"
+msgstr "خروج"
+
+msgid "View"
+msgstr "عرض"
+
+msgid "World Clock"
+msgstr "الساعة العالمية"
+
+msgid "Alarms"
+msgstr "المنبهات"
+
+msgid "Stopwatch"
+msgstr "ساعة الإيقاف"
+
+msgid "Timers"
+msgstr "المؤقتات"
+
+msgid "Theme: System"
+msgstr "السمة: النظام"
+
+msgid "Theme: Light"
+msgstr "السمة: فاتح"
+
+msgid "Theme: Dark"
+msgstr "السمة: داكن"
+
+msgid "Theme: Live Monet"
+msgstr "السمة: مونيه الحي"
+
+# Default Alarms
+msgid "Wake Up"
+msgstr "الاستيقاظ"
+
+msgid "Weekdays"
+msgstr "أيام الأسبوع"
+
+msgid "Standup"
+msgstr "الاجتماع الصباحي"
+
+msgid "Mon–Fri"
+msgstr "الإثنين–الجمعة"
+
+msgid "Wind Down"
+msgstr "الاسترخاء"
+
+msgid "Every day"
+msgstr "كل يوم"
+
+# Header & World Clock
+msgid "Edit"
+msgstr "تحرير"
+
+msgid "Done"
+msgstr "تم"
+
+msgid "Add City to World Clock"
+msgstr "إضافة مدينة إلى الساعة العالمية"
+
+# Alarms
+msgid "Stop Alarm"
+msgstr "إيقاف المنبه"
+
+msgid "Alarm Ringing — "
+msgstr "يرن المنبه — "
+
+msgid "Alarm name..."
+msgstr "اسم المنبه..."
+
+msgid "Save Alarm"
+msgstr "حفظ المنبه"
+
+msgid "AM"
+msgstr "ص"
+
+msgid "PM"
+msgstr "م"
+
+msgid "Click any box to type exact time, or scroll with mouse wheel"
+msgstr "انقر على أي مربع لكتابة الوقت بالضبط، أو مرر بعجلة الفأرة"
+
+# Stopwatch
+msgid "Lap"
+msgstr "دورة"
+
+msgid "Reset"
+msgstr "إعادة ضبط"
+
+msgid "Stop"
+msgstr "إيقاف"
+
+msgid "Start"
+msgstr "بدء"
+
+msgid "Laps"
+msgstr "الدورات"
+
+msgid "Press Start and tap Lap to record splits"
+msgstr "اضغط على بدء ثم دورة لتسجيل الأوقات"
+
+msgid "Lap "
+msgstr "دورة "
+
+# Timers
+msgid "Time's Up!"
+msgstr "انتهى الوقت!"
+
+msgid "Ends at "
+msgstr "ينتهي في "
+
+msgid "Ready"
+msgstr "جاهز"
+
+msgid "Custom"
+msgstr "مخصص"
+
+msgid "Set Timer"
+msgstr "ضبط المؤقت"
+
+msgid "Pause"
+msgstr "إيقاف مؤقت"

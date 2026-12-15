@@ -1,0 +1,140 @@
+# VAXP Clock — zh_CN
+msgid ""
+msgstr ""
+"Project-Id-Version: clock 0.1.0\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Clock"
+msgstr "时钟"
+
+msgid "VAXP Clock — Alarm"
+msgstr "VAXP 时钟 — 闹钟"
+
+msgid "File"
+msgstr "文件"
+
+msgid "Add City / Alarm..."
+msgstr "添加城市 / 闹钟..."
+
+msgid "Edit Mode"
+msgstr "编辑模式"
+
+msgid "Quit"
+msgstr "退出"
+
+msgid "View"
+msgstr "视图"
+
+msgid "World Clock"
+msgstr "世界时钟"
+
+msgid "Alarms"
+msgstr "闹钟"
+
+msgid "Stopwatch"
+msgstr "秒表"
+
+msgid "Timers"
+msgstr "计时器"
+
+msgid "Theme: System"
+msgstr "主题：系统"
+
+msgid "Theme: Light"
+msgstr "主题：浅色"
+
+msgid "Theme: Dark"
+msgstr "主题：深色"
+
+msgid "Theme: Live Monet"
+msgstr "主题：动态莫奈"
+
+msgid "Wake Up"
+msgstr "起床"
+
+msgid "Weekdays"
+msgstr "工作日"
+
+msgid "Standup"
+msgstr "站会"
+
+msgid "Mon–Fri"
+msgstr "周一至周五"
+
+msgid "Wind Down"
+msgstr "休息"
+
+msgid "Every day"
+msgstr "每天"
+
+msgid "Edit"
+msgstr "编辑"
+
+msgid "Done"
+msgstr "完成"
+
+msgid "Add City to World Clock"
+msgstr "添加城市到世界时钟"
+
+msgid "Stop Alarm"
+msgstr "停止闹钟"
+
+msgid "Alarm Ringing — "
+msgstr "闹钟响起 — "
+
+msgid "Alarm name..."
+msgstr "闹钟名称..."
+
+msgid "Save Alarm"
+msgstr "保存闹钟"
+
+msgid "AM"
+msgstr "上午"
+
+msgid "PM"
+msgstr "下午"
+
+msgid "Click any box to type exact time, or scroll with mouse wheel"
+msgstr "点击任意输入框键入精确时间，或使用鼠标滚轮调整"
+
+msgid "Lap"
+msgstr "计次"
+
+msgid "Reset"
+msgstr "复位"
+
+msgid "Stop"
+msgstr "停止"
+
+msgid "Start"
+msgstr "开始"
+
+msgid "Laps"
+msgstr "计次"
+
+msgid "Press Start and tap Lap to record splits"
+msgstr "按“开始”并点击“计次”以记录分段"
+
+msgid "Lap "
+msgstr "计次 "
+
+msgid "Time's Up!"
+msgstr "时间到！"
+
+msgid "Ends at "
+msgstr "结束于 "
+
+msgid "Ready"
+msgstr "就绪"
+
+msgid "Custom"
+msgstr "自定义"
+
+msgid "Set Timer"
+msgstr "设置计时器"
+
+msgid "Pause"
+msgstr "暂停"

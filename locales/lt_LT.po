@@ -1,0 +1,140 @@
+# VAXP Clock — lt_LT
+msgid ""
+msgstr ""
+"Project-Id-Version: clock 0.1.0\n"
+"Language: lt_LT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Clock"
+msgstr "Laikrodis"
+
+msgid "VAXP Clock — Alarm"
+msgstr "VAXP Laikrodis — Žadintuvas"
+
+msgid "File"
+msgstr "Failas"
+
+msgid "Add City / Alarm..."
+msgstr "Pridėti miestą / žadintuvą..."
+
+msgid "Edit Mode"
+msgstr "Redagavimo režimas"
+
+msgid "Quit"
+msgstr "Išeiti"
+
+msgid "View"
+msgstr "Rodinys"
+
+msgid "World Clock"
+msgstr "Pasaulio laikas"
+
+msgid "Alarms"
+msgstr "Žadintuvai"
+
+msgid "Stopwatch"
+msgstr "Chronometras"
+
+msgid "Timers"
+msgstr "Laikmačiai"
+
+msgid "Theme: System"
+msgstr "Tema: Sistemos"
+
+msgid "Theme: Light"
+msgstr "Tema: Šviesi"
+
+msgid "Theme: Dark"
+msgstr "Tema: Tamsi"
+
+msgid "Theme: Live Monet"
+msgstr "Tema: Live Monet"
+
+msgid "Wake Up"
+msgstr "Kėlimasis"
+
+msgid "Weekdays"
+msgstr "Darbo dienomis"
+
+msgid "Standup"
+msgstr "Rytinis susitikimas"
+
+msgid "Mon–Fri"
+msgstr "Pr–Pn"
+
+msgid "Wind Down"
+msgstr "Poilsis"
+
+msgid "Every day"
+msgstr "Kasdien"
+
+msgid "Edit"
+msgstr "Redaguoti"
+
+msgid "Done"
+msgstr "Atlikta"
+
+msgid "Add City to World Clock"
+msgstr "Pridėti miestą į pasaulio laikrodį"
+
+msgid "Stop Alarm"
+msgstr "Sustabdyti žadintuvą"
+
+msgid "Alarm Ringing — "
+msgstr "Skamba žadintuvas — "
+
+msgid "Alarm name..."
+msgstr "Žadintuvo pavadinimas..."
+
+msgid "Save Alarm"
+msgstr "Išsaugoti žadintuvą"
+
+msgid "AM"
+msgstr "AM"
+
+msgid "PM"
+msgstr "PM"
+
+msgid "Click any box to type exact time, or scroll with mouse wheel"
+msgstr "Spustelėkite bet kurį laukelį, kad įvestumėte tikslų laiką, arba slinkite pelės ratuku"
+
+msgid "Lap"
+msgstr "Ratas"
+
+msgid "Reset"
+msgstr "Atstatyti"
+
+msgid "Stop"
+msgstr "Stabdyti"
+
+msgid "Start"
+msgstr "Pradėti"
+
+msgid "Laps"
+msgstr "Ratai"
+
+msgid "Press Start and tap Lap to record splits"
+msgstr "Paspauskite Pradėti ir bakstelėkite Ratas, kad įrašytumėte tarpinius laikus"
+
+msgid "Lap "
+msgstr "Ratas "
+
+msgid "Time's Up!"
+msgstr "Laikas baigėsi!"
+
+msgid "Ends at "
+msgstr "Baigiasi "
+
+msgid "Ready"
+msgstr "Paruošta"
+
+msgid "Custom"
+msgstr "Pasirinktinis"
+
+msgid "Set Timer"
+msgstr "Nustatyti laikmatį"
+
+msgid "Pause"
+msgstr "Pristabdyti"

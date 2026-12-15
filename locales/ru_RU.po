@@ -1,0 +1,140 @@
+# VAXP Clock — ru_RU
+msgid ""
+msgstr ""
+"Project-Id-Version: clock 0.1.0\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Clock"
+msgstr "Часы"
+
+msgid "VAXP Clock — Alarm"
+msgstr "VAXP Часы — Будильник"
+
+msgid "File"
+msgstr "Файл"
+
+msgid "Add City / Alarm..."
+msgstr "Добавить город / будильник..."
+
+msgid "Edit Mode"
+msgstr "Режим редактирования"
+
+msgid "Quit"
+msgstr "Выход"
+
+msgid "View"
+msgstr "Вид"
+
+msgid "World Clock"
+msgstr "Мировое время"
+
+msgid "Alarms"
+msgstr "Будильники"
+
+msgid "Stopwatch"
+msgstr "Секундомер"
+
+msgid "Timers"
+msgstr "Таймеры"
+
+msgid "Theme: System"
+msgstr "Тема: Системная"
+
+msgid "Theme: Light"
+msgstr "Тема: Светлая"
+
+msgid "Theme: Dark"
+msgstr "Тема: Тёмная"
+
+msgid "Theme: Live Monet"
+msgstr "Тема: Живой Моне"
+
+msgid "Wake Up"
+msgstr "Подъём"
+
+msgid "Weekdays"
+msgstr "Будни"
+
+msgid "Standup"
+msgstr "Утренняя встреча"
+
+msgid "Mon–Fri"
+msgstr "Пн–Пт"
+
+msgid "Wind Down"
+msgstr "Отдых"
+
+msgid "Every day"
+msgstr "Каждый день"
+
+msgid "Edit"
+msgstr "Изменить"
+
+msgid "Done"
+msgstr "Готово"
+
+msgid "Add City to World Clock"
+msgstr "Добавить город в мировое время"
+
+msgid "Stop Alarm"
+msgstr "Остановить будильник"
+
+msgid "Alarm Ringing — "
+msgstr "Будильник звенит — "
+
+msgid "Alarm name..."
+msgstr "Название будильника..."
+
+msgid "Save Alarm"
+msgstr "Сохранить будильник"
+
+msgid "AM"
+msgstr "AM"
+
+msgid "PM"
+msgstr "PM"
+
+msgid "Click any box to type exact time, or scroll with mouse wheel"
+msgstr "Нажмите на любое поле для ввода точного времени или прокрутите колесом мыши"
+
+msgid "Lap"
+msgstr "Круг"
+
+msgid "Reset"
+msgstr "Сброс"
+
+msgid "Stop"
+msgstr "Стоп"
+
+msgid "Start"
+msgstr "Старт"
+
+msgid "Laps"
+msgstr "Круги"
+
+msgid "Press Start and tap Lap to record splits"
+msgstr "Нажмите Старт и нажимайте Круг для записи отсечек"
+
+msgid "Lap "
+msgstr "Круг "
+
+msgid "Time's Up!"
+msgstr "Время вышло!"
+
+msgid "Ends at "
+msgstr "Завершится в "
+
+msgid "Ready"
+msgstr "Готово"
+
+msgid "Custom"
+msgstr "Своё время"
+
+msgid "Set Timer"
+msgstr "Установить таймер"
+
+msgid "Pause"
+msgstr "Пауза"

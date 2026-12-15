@@ -1,0 +1,140 @@
+# VAXP Clock — bn_BD
+msgid ""
+msgstr ""
+"Project-Id-Version: clock 0.1.0\n"
+"Language: bn_BD\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Clock"
+msgstr "ঘড়ি"
+
+msgid "VAXP Clock — Alarm"
+msgstr "VAXP ঘড়ি — অ্যালার্ম"
+
+msgid "File"
+msgstr "ফাইল"
+
+msgid "Add City / Alarm..."
+msgstr "শহর / অ্যালার্ম যোগ করুন..."
+
+msgid "Edit Mode"
+msgstr "সম্পাদনা মোড"
+
+msgid "Quit"
+msgstr "প্রস্থান"
+
+msgid "View"
+msgstr "দর্শন"
+
+msgid "World Clock"
+msgstr "বিশ্ব ঘড়ি"
+
+msgid "Alarms"
+msgstr "অ্যালার্ম"
+
+msgid "Stopwatch"
+msgstr "স্টপওয়াচ"
+
+msgid "Timers"
+msgstr "টাইমার"
+
+msgid "Theme: System"
+msgstr "থিম: সিস্টেম"
+
+msgid "Theme: Light"
+msgstr "থিম: হালকা"
+
+msgid "Theme: Dark"
+msgstr "থিম: গাঢ়"
+
+msgid "Theme: Live Monet"
+msgstr "থিম: লাইভ মনেট"
+
+msgid "Wake Up"
+msgstr "ঘুম থেকে ওঠা"
+
+msgid "Weekdays"
+msgstr "কর্মদিবস"
+
+msgid "Standup"
+msgstr "স্ট্যান্ডআপ"
+
+msgid "Mon–Fri"
+msgstr "সোম–শুক্র"
+
+msgid "Wind Down"
+msgstr "বিশ্রাম"
+
+msgid "Every day"
+msgstr "প্রতিদিন"
+
+msgid "Edit"
+msgstr "সম্পাদনা"
+
+msgid "Done"
+msgstr "সম্পন্ন"
+
+msgid "Add City to World Clock"
+msgstr "বিশ্ব ঘড়িতে শহর যোগ করুন"
+
+msgid "Stop Alarm"
+msgstr "অ্যালার্ম বন্ধ করুন"
+
+msgid "Alarm Ringing — "
+msgstr "অ্যালার্ম বাজছে — "
+
+msgid "Alarm name..."
+msgstr "অ্যালার্মের নাম..."
+
+msgid "Save Alarm"
+msgstr "অ্যালার্ম সংরক্ষণ করুন"
+
+msgid "AM"
+msgstr "AM"
+
+msgid "PM"
+msgstr "PM"
+
+msgid "Click any box to type exact time, or scroll with mouse wheel"
+msgstr "সঠিক সময় লিখতে যেকোনো বক্সে ক্লিক করুন, অথবা মাউস হুইল ঘোরান"
+
+msgid "Lap"
+msgstr "ল্যাপ"
+
+msgid "Reset"
+msgstr "রিসেট"
+
+msgid "Stop"
+msgstr "থামুন"
+
+msgid "Start"
+msgstr "শুরু"
+
+msgid "Laps"
+msgstr "ল্যাপসমূহ"
+
+msgid "Press Start and tap Lap to record splits"
+msgstr "সময় রেকর্ড করতে শুরু চাপুন এবং ল্যাপে ট্যাপ করুন"
+
+msgid "Lap "
+msgstr "ল্যাপ "
+
+msgid "Time's Up!"
+msgstr "সময় শেষ!"
+
+msgid "Ends at "
+msgstr "শেষ হবে "
+
+msgid "Ready"
+msgstr "প্রস্তুত"
+
+msgid "Custom"
+msgstr "কাস্টম"
+
+msgid "Set Timer"
+msgstr "টাইমার সেট করুন"
+
+msgid "Pause"
+msgstr "বিরতি"

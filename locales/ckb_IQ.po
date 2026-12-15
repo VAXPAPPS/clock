@@ -1,0 +1,140 @@
+# VAXP Clock — ckb_IQ
+msgid ""
+msgstr ""
+"Project-Id-Version: clock 0.1.0\n"
+"Language: ckb_IQ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Clock"
+msgstr "کاتژمێر"
+
+msgid "VAXP Clock — Alarm"
+msgstr "کاتژمێری VAXP — زەنگ"
+
+msgid "File"
+msgstr "پەڕگە"
+
+msgid "Add City / Alarm..."
+msgstr "زیادکردنی شار / زەنگ..."
+
+msgid "Edit Mode"
+msgstr "دۆخی دەستکاری"
+
+msgid "Quit"
+msgstr "دەرچوون"
+
+msgid "View"
+msgstr "پیشاندان"
+
+msgid "World Clock"
+msgstr "کاتژمێری جیهانی"
+
+msgid "Alarms"
+msgstr "زەنگەکان"
+
+msgid "Stopwatch"
+msgstr "کاتپێو"
+
+msgid "Timers"
+msgstr "کاتگرەوەکان"
+
+msgid "Theme: System"
+msgstr "ڕووکار: سیستەم"
+
+msgid "Theme: Light"
+msgstr "ڕووکار: ڕووناک"
+
+msgid "Theme: Dark"
+msgstr "ڕووکار: تاریک"
+
+msgid "Theme: Live Monet"
+msgstr "ڕووکار: مۆنێی زیندوو"
+
+msgid "Wake Up"
+msgstr "هەستان لە خەو"
+
+msgid "Weekdays"
+msgstr "ڕۆژانی کار"
+
+msgid "Standup"
+msgstr "کۆبوونەوەی بەیانیان"
+
+msgid "Mon–Fri"
+msgstr "دووشەممە–هەینی"
+
+msgid "Wind Down"
+msgstr "پشوودان"
+
+msgid "Every day"
+msgstr "هەموو ڕۆژێک"
+
+msgid "Edit"
+msgstr "دەستکاری"
+
+msgid "Done"
+msgstr "تەواو"
+
+msgid "Add City to World Clock"
+msgstr "زیادکردنی شار بۆ کاتژمێری جیهانی"
+
+msgid "Stop Alarm"
+msgstr "وەستاندنی زەنگ"
+
+msgid "Alarm Ringing — "
+msgstr "زەنگ لێدەدات — "
+
+msgid "Alarm name..."
+msgstr "ناوی زەنگ..."
+
+msgid "Save Alarm"
+msgstr "پاشەکەوتکردنی زەنگ"
+
+msgid "AM"
+msgstr "پ.ن"
+
+msgid "PM"
+msgstr "د.ن"
+
+msgid "Click any box to type exact time, or scroll with mouse wheel"
+msgstr "کرتە لە هەر چوارگۆشەیەک بکە بۆ نووسینی کاتی ورد، یان بە تەگەرەی ماوس بیگۆڕە"
+
+msgid "Lap"
+msgstr "خول"
+
+msgid "Reset"
+msgstr "سفرکردنەوە"
+
+msgid "Stop"
+msgstr "وەستان"
+
+msgid "Start"
+msgstr "دەستپێکردن"
+
+msgid "Laps"
+msgstr "خولەکان"
+
+msgid "Press Start and tap Lap to record splits"
+msgstr "دەستپێکردن داگرە و پاشان خول بۆ تۆمارکردنی کاتەکان"
+
+msgid "Lap "
+msgstr "خول "
+
+msgid "Time's Up!"
+msgstr "کات تەواو بوو!"
+
+msgid "Ends at "
+msgstr "کۆتایی دێت لە "
+
+msgid "Ready"
+msgstr "ئامادە"
+
+msgid "Custom"
+msgstr "دەستکرد"
+
+msgid "Set Timer"
+msgstr "دانانی کاتگرەوە"
+
+msgid "Pause"
+msgstr "وەستاندنی کاتی"

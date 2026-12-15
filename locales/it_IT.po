@@ -1,0 +1,140 @@
+# VAXP Clock — it_IT
+msgid ""
+msgstr ""
+"Project-Id-Version: clock 0.1.0\n"
+"Language: it_IT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Clock"
+msgstr "Orologio"
+
+msgid "VAXP Clock — Alarm"
+msgstr "VAXP Orologio — Sveglia"
+
+msgid "File"
+msgstr "File"
+
+msgid "Add City / Alarm..."
+msgstr "Aggiungi città / sveglia..."
+
+msgid "Edit Mode"
+msgstr "Modalità modifica"
+
+msgid "Quit"
+msgstr "Esci"
+
+msgid "View"
+msgstr "Visualizza"
+
+msgid "World Clock"
+msgstr "Orologio mondiale"
+
+msgid "Alarms"
+msgstr "Sveglie"
+
+msgid "Stopwatch"
+msgstr "Cronometro"
+
+msgid "Timers"
+msgstr "Timer"
+
+msgid "Theme: System"
+msgstr "Tema: Sistema"
+
+msgid "Theme: Light"
+msgstr "Tema: Chiaro"
+
+msgid "Theme: Dark"
+msgstr "Tema: Scuro"
+
+msgid "Theme: Live Monet"
+msgstr "Tema: Monet dal vivo"
+
+msgid "Wake Up"
+msgstr "Sveglia"
+
+msgid "Weekdays"
+msgstr "Giorni feriali"
+
+msgid "Standup"
+msgstr "Riunione mattutina"
+
+msgid "Mon–Fri"
+msgstr "Lun–Ven"
+
+msgid "Wind Down"
+msgstr "Relax"
+
+msgid "Every day"
+msgstr "Ogni giorno"
+
+msgid "Edit"
+msgstr "Modifica"
+
+msgid "Done"
+msgstr "Fine"
+
+msgid "Add City to World Clock"
+msgstr "Aggiungi città all'orologio mondiale"
+
+msgid "Stop Alarm"
+msgstr "Ferma sveglia"
+
+msgid "Alarm Ringing — "
+msgstr "Sveglia attiva — "
+
+msgid "Alarm name..."
+msgstr "Nome sveglia..."
+
+msgid "Save Alarm"
+msgstr "Salva sveglia"
+
+msgid "AM"
+msgstr "AM"
+
+msgid "PM"
+msgstr "PM"
+
+msgid "Click any box to type exact time, or scroll with mouse wheel"
+msgstr "Fai clic su qualsiasi casella per inserire l'ora esatta o scorri con la rotellina"
+
+msgid "Lap"
+msgstr "Giro"
+
+msgid "Reset"
+msgstr "Azzera"
+
+msgid "Stop"
+msgstr "Ferma"
+
+msgid "Start"
+msgstr "Avvia"
+
+msgid "Laps"
+msgstr "Giri"
+
+msgid "Press Start and tap Lap to record splits"
+msgstr "Premi Avvia e tocca Giro per registrare i parziali"
+
+msgid "Lap "
+msgstr "Giro "
+
+msgid "Time's Up!"
+msgstr "Tempo scaduto!"
+
+msgid "Ends at "
+msgstr "Termina alle "
+
+msgid "Ready"
+msgstr "Pronto"
+
+msgid "Custom"
+msgstr "Personalizzato"
+
+msgid "Set Timer"
+msgstr "Imposta timer"
+
+msgid "Pause"
+msgstr "Pausa"

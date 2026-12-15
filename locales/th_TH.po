@@ -1,0 +1,140 @@
+# VAXP Clock — th_TH
+msgid ""
+msgstr ""
+"Project-Id-Version: clock 0.1.0\n"
+"Language: th_TH\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Clock"
+msgstr "นาฬิกา"
+
+msgid "VAXP Clock — Alarm"
+msgstr "VAXP นาฬิกา — นาฬิกาปลุก"
+
+msgid "File"
+msgstr "ไฟล์"
+
+msgid "Add City / Alarm..."
+msgstr "เพิ่มเมือง / นาฬิกาปลุก..."
+
+msgid "Edit Mode"
+msgstr "โหมดแก้ไข"
+
+msgid "Quit"
+msgstr "ออก"
+
+msgid "View"
+msgstr "มุมมอง"
+
+msgid "World Clock"
+msgstr "นาฬิกาโลก"
+
+msgid "Alarms"
+msgstr "นาฬิกาปลุก"
+
+msgid "Stopwatch"
+msgstr "นาฬิกาจับเวลา"
+
+msgid "Timers"
+msgstr "ตัวจับเวลา"
+
+msgid "Theme: System"
+msgstr "ธีม: ระบบ"
+
+msgid "Theme: Light"
+msgstr "ธีม: สว่าง"
+
+msgid "Theme: Dark"
+msgstr "ธีม: มืด"
+
+msgid "Theme: Live Monet"
+msgstr "ธีม: Live Monet"
+
+msgid "Wake Up"
+msgstr "ตื่นนอน"
+
+msgid "Weekdays"
+msgstr "วันธรรมดา"
+
+msgid "Standup"
+msgstr "ประชุมเช้า"
+
+msgid "Mon–Fri"
+msgstr "จ.–ศ."
+
+msgid "Wind Down"
+msgstr "พักผ่อน"
+
+msgid "Every day"
+msgstr "ทุกวัน"
+
+msgid "Edit"
+msgstr "แก้ไข"
+
+msgid "Done"
+msgstr "เสร็จสิ้น"
+
+msgid "Add City to World Clock"
+msgstr "เพิ่มเมืองในนาฬิกาโลก"
+
+msgid "Stop Alarm"
+msgstr "หยุดปลุก"
+
+msgid "Alarm Ringing — "
+msgstr "นาฬิกาปลุกกำลังดัง — "
+
+msgid "Alarm name..."
+msgstr "ชื่อนาฬิกาปลุก..."
+
+msgid "Save Alarm"
+msgstr "บันทึกนาฬิกาปลุก"
+
+msgid "AM"
+msgstr "AM"
+
+msgid "PM"
+msgstr "PM"
+
+msgid "Click any box to type exact time, or scroll with mouse wheel"
+msgstr "คลิกที่ช่องใดก็ได้เพื่อพิมพ์เวลาที่ต้องการ หรือเลื่อนด้วยล้อเมาส์"
+
+msgid "Lap"
+msgstr "รอบ"
+
+msgid "Reset"
+msgstr "รีเซ็ต"
+
+msgid "Stop"
+msgstr "หยุด"
+
+msgid "Start"
+msgstr "เริ่ม"
+
+msgid "Laps"
+msgstr "รอบเวลา"
+
+msgid "Press Start and tap Lap to record splits"
+msgstr "กด เริ่ม แล้วแตะ รอบ เพื่อบันทึกเวลา"
+
+msgid "Lap "
+msgstr "รอบ "
+
+msgid "Time's Up!"
+msgstr "หมดเวลาแล้ว!"
+
+msgid "Ends at "
+msgstr "สิ้นสุดเวลา "
+
+msgid "Ready"
+msgstr "พร้อม"
+
+msgid "Custom"
+msgstr "กำหนดเอง"
+
+msgid "Set Timer"
+msgstr "ตั้งเวลา"
+
+msgid "Pause"
+msgstr "พัก"

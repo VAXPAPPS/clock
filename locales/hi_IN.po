@@ -1,0 +1,140 @@
+# VAXP Clock — hi_IN
+msgid ""
+msgstr ""
+"Project-Id-Version: clock 0.1.0\n"
+"Language: hi_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Clock"
+msgstr "घड़ी"
+
+msgid "VAXP Clock — Alarm"
+msgstr "VAXP घड़ी — अलार्म"
+
+msgid "File"
+msgstr "फ़ाइल"
+
+msgid "Add City / Alarm..."
+msgstr "शहर / अलार्म जोड़ें..."
+
+msgid "Edit Mode"
+msgstr "संपादन मोड"
+
+msgid "Quit"
+msgstr "बाहर निकलें"
+
+msgid "View"
+msgstr "दृश्य"
+
+msgid "World Clock"
+msgstr "विश्व घड़ी"
+
+msgid "Alarms"
+msgstr "अलार्म"
+
+msgid "Stopwatch"
+msgstr "स्टॉपवॉच"
+
+msgid "Timers"
+msgstr "टाइमर"
+
+msgid "Theme: System"
+msgstr "थीम: सिस्टम"
+
+msgid "Theme: Light"
+msgstr "थीम: हल्का"
+
+msgid "Theme: Dark"
+msgstr "थीम: गहरा"
+
+msgid "Theme: Live Monet"
+msgstr "थीम: लाइव मोनेट"
+
+msgid "Wake Up"
+msgstr "जागना"
+
+msgid "Weekdays"
+msgstr "कार्यदिवस"
+
+msgid "Standup"
+msgstr "स्टैंडअप"
+
+msgid "Mon–Fri"
+msgstr "सोम–शुक्र"
+
+msgid "Wind Down"
+msgstr "आराम"
+
+msgid "Every day"
+msgstr "हर दिन"
+
+msgid "Edit"
+msgstr "संपादित करें"
+
+msgid "Done"
+msgstr "हो गया"
+
+msgid "Add City to World Clock"
+msgstr "विश्व घड़ी में शहर जोड़ें"
+
+msgid "Stop Alarm"
+msgstr "अलार्म बंद करें"
+
+msgid "Alarm Ringing — "
+msgstr "अलार्म बज रहा है — "
+
+msgid "Alarm name..."
+msgstr "अलार्म का नाम..."
+
+msgid "Save Alarm"
+msgstr "अलार्म सहेजें"
+
+msgid "AM"
+msgstr "AM"
+
+msgid "PM"
+msgstr "PM"
+
+msgid "Click any box to type exact time, or scroll with mouse wheel"
+msgstr "सही समय लिखने के लिए किसी भी बॉक्स पर क्लिक करें, या माउस व्हील से स्क्रॉल करें"
+
+msgid "Lap"
+msgstr "लैप"
+
+msgid "Reset"
+msgstr "रीसेट"
+
+msgid "Stop"
+msgstr "रोकें"
+
+msgid "Start"
+msgstr "शुरू करें"
+
+msgid "Laps"
+msgstr "लैप्स"
+
+msgid "Press Start and tap Lap to record splits"
+msgstr "समय रिकॉर्ड करने के लिए शुरू करें दबाएं और लैप पर टैप करें"
+
+msgid "Lap "
+msgstr "लैप "
+
+msgid "Time's Up!"
+msgstr "समय समाप्त!"
+
+msgid "Ends at "
+msgstr "समाप्त होगा "
+
+msgid "Ready"
+msgstr "तैयार"
+
+msgid "Custom"
+msgstr "कस्टम"
+
+msgid "Set Timer"
+msgstr "टाइमर सेट करें"
+
+msgid "Pause"
+msgstr "रोकें"

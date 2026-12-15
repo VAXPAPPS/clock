@@ -1,0 +1,140 @@
+# VAXP Clock — sl_SI
+msgid ""
+msgstr ""
+"Project-Id-Version: clock 0.1.0\n"
+"Language: sl_SI\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Clock"
+msgstr "Ura"
+
+msgid "VAXP Clock — Alarm"
+msgstr "VAXP Ura — Budilka"
+
+msgid "File"
+msgstr "Datoteka"
+
+msgid "Add City / Alarm..."
+msgstr "Dodaj mesto / budilko..."
+
+msgid "Edit Mode"
+msgstr "Način urejanja"
+
+msgid "Quit"
+msgstr "Izhod"
+
+msgid "View"
+msgstr "Pogled"
+
+msgid "World Clock"
+msgstr "Svetovna ura"
+
+msgid "Alarms"
+msgstr "Budilke"
+
+msgid "Stopwatch"
+msgstr "Štoparica"
+
+msgid "Timers"
+msgstr "Časovniki"
+
+msgid "Theme: System"
+msgstr "Tema: Sistemska"
+
+msgid "Theme: Light"
+msgstr "Tema: Svetla"
+
+msgid "Theme: Dark"
+msgstr "Tema: Temna"
+
+msgid "Theme: Live Monet"
+msgstr "Tema: Live Monet"
+
+msgid "Wake Up"
+msgstr "Bujenje"
+
+msgid "Weekdays"
+msgstr "Delavniki"
+
+msgid "Standup"
+msgstr "Jutranji sestanek"
+
+msgid "Mon–Fri"
+msgstr "Pon–Pet"
+
+msgid "Wind Down"
+msgstr "Sprostitev"
+
+msgid "Every day"
+msgstr "Vsak dan"
+
+msgid "Edit"
+msgstr "Uredi"
+
+msgid "Done"
+msgstr "Končano"
+
+msgid "Add City to World Clock"
+msgstr "Dodaj mesto v svetovno uro"
+
+msgid "Stop Alarm"
+msgstr "Ustavi budilko"
+
+msgid "Alarm Ringing — "
+msgstr "Budilka zvoni — "
+
+msgid "Alarm name..."
+msgstr "Ime budilke..."
+
+msgid "Save Alarm"
+msgstr "Shrani budilko"
+
+msgid "AM"
+msgstr "AM"
+
+msgid "PM"
+msgstr "PM"
+
+msgid "Click any box to type exact time, or scroll with mouse wheel"
+msgstr "Kliknite poljubno polje za vnos točnega časa ali uporabite kolešček miške"
+
+msgid "Lap"
+msgstr "Krog"
+
+msgid "Reset"
+msgstr "Ponastavi"
+
+msgid "Stop"
+msgstr "Ustavi"
+
+msgid "Start"
+msgstr "Začni"
+
+msgid "Laps"
+msgstr "Krogi"
+
+msgid "Press Start and tap Lap to record splits"
+msgstr "Pritisnite Začni in tapnite Krog za beleženje vmesnih časov"
+
+msgid "Lap "
+msgstr "Krog "
+
+msgid "Time's Up!"
+msgstr "Čas je potekel!"
+
+msgid "Ends at "
+msgstr "Konča se ob "
+
+msgid "Ready"
+msgstr "Pripravljeno"
+
+msgid "Custom"
+msgstr "Po meri"
+
+msgid "Set Timer"
+msgstr "Nastavi časovnik"
+
+msgid "Pause"
+msgstr "Premor"

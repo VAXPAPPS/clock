@@ -1,0 +1,140 @@
+# VAXP Clock — ms_MY
+msgid ""
+msgstr ""
+"Project-Id-Version: clock 0.1.0\n"
+"Language: ms_MY\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Clock"
+msgstr "Jam"
+
+msgid "VAXP Clock — Alarm"
+msgstr "VAXP Jam — Penggera"
+
+msgid "File"
+msgstr "Fail"
+
+msgid "Add City / Alarm..."
+msgstr "Tambah Bandar / Penggera..."
+
+msgid "Edit Mode"
+msgstr "Mod Sunting"
+
+msgid "Quit"
+msgstr "Keluar"
+
+msgid "View"
+msgstr "Paparan"
+
+msgid "World Clock"
+msgstr "Jam Dunia"
+
+msgid "Alarms"
+msgstr "Penggera"
+
+msgid "Stopwatch"
+msgstr "Jam Randik"
+
+msgid "Timers"
+msgstr "Pemasa"
+
+msgid "Theme: System"
+msgstr "Tema: Sistem"
+
+msgid "Theme: Light"
+msgstr "Tema: Cerah"
+
+msgid "Theme: Dark"
+msgstr "Tema: Gelap"
+
+msgid "Theme: Live Monet"
+msgstr "Tema: Live Monet"
+
+msgid "Wake Up"
+msgstr "Bangun Tidur"
+
+msgid "Weekdays"
+msgstr "Hari Bekerja"
+
+msgid "Standup"
+msgstr "Mesyuarat Pagi"
+
+msgid "Mon–Fri"
+msgstr "Isn–Jum"
+
+msgid "Wind Down"
+msgstr "Rehat"
+
+msgid "Every day"
+msgstr "Setiap hari"
+
+msgid "Edit"
+msgstr "Sunting"
+
+msgid "Done"
+msgstr "Selesai"
+
+msgid "Add City to World Clock"
+msgstr "Tambah Bandar ke Jam Dunia"
+
+msgid "Stop Alarm"
+msgstr "Hentikan Penggera"
+
+msgid "Alarm Ringing — "
+msgstr "Penggera Berbunyi — "
+
+msgid "Alarm name..."
+msgstr "Nama penggera..."
+
+msgid "Save Alarm"
+msgstr "Simpan Penggera"
+
+msgid "AM"
+msgstr "PG"
+
+msgid "PM"
+msgstr "PTG"
+
+msgid "Click any box to type exact time, or scroll with mouse wheel"
+msgstr "Klik mana-mana kotak untuk menaip masa tepat, atau tatal dengan roda tetikus"
+
+msgid "Lap"
+msgstr "Pusingan"
+
+msgid "Reset"
+msgstr "Set Semula"
+
+msgid "Stop"
+msgstr "Berhenti"
+
+msgid "Start"
+msgstr "Mula"
+
+msgid "Laps"
+msgstr "Pusingan"
+
+msgid "Press Start and tap Lap to record splits"
+msgstr "Tekan Mula dan ketik Pusingan untuk merekod masa"
+
+msgid "Lap "
+msgstr "Pusingan "
+
+msgid "Time's Up!"
+msgstr "Masa Tamat!"
+
+msgid "Ends at "
+msgstr "Tamat pada "
+
+msgid "Ready"
+msgstr "Sedia"
+
+msgid "Custom"
+msgstr "Tersuai"
+
+msgid "Set Timer"
+msgstr "Tetapkan Pemasa"
+
+msgid "Pause"
+msgstr "Jeda"

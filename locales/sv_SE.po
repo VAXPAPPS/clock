@@ -1,0 +1,140 @@
+# VAXP Clock — sv_SE
+msgid ""
+msgstr ""
+"Project-Id-Version: clock 0.1.0\n"
+"Language: sv_SE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Clock"
+msgstr "Klocka"
+
+msgid "VAXP Clock — Alarm"
+msgstr "VAXP Klocka — Alarm"
+
+msgid "File"
+msgstr "Arkiv"
+
+msgid "Add City / Alarm..."
+msgstr "Lägg till stad / alarm..."
+
+msgid "Edit Mode"
+msgstr "Redigeringsläge"
+
+msgid "Quit"
+msgstr "Avsluta"
+
+msgid "View"
+msgstr "Visa"
+
+msgid "World Clock"
+msgstr "Världsklocka"
+
+msgid "Alarms"
+msgstr "Alarm"
+
+msgid "Stopwatch"
+msgstr "Tidtagarur"
+
+msgid "Timers"
+msgstr "Timers"
+
+msgid "Theme: System"
+msgstr "Tema: System"
+
+msgid "Theme: Light"
+msgstr "Tema: Ljust"
+
+msgid "Theme: Dark"
+msgstr "Tema: Mörkt"
+
+msgid "Theme: Live Monet"
+msgstr "Tema: Live Monet"
+
+msgid "Wake Up"
+msgstr "Vakna"
+
+msgid "Weekdays"
+msgstr "Vardagar"
+
+msgid "Standup"
+msgstr "Morgonmöte"
+
+msgid "Mon–Fri"
+msgstr "Mån–Fre"
+
+msgid "Wind Down"
+msgstr "Varva ner"
+
+msgid "Every day"
+msgstr "Varje dag"
+
+msgid "Edit"
+msgstr "Redigera"
+
+msgid "Done"
+msgstr "Klar"
+
+msgid "Add City to World Clock"
+msgstr "Lägg till stad i världsklockan"
+
+msgid "Stop Alarm"
+msgstr "Stoppa alarm"
+
+msgid "Alarm Ringing — "
+msgstr "Alarm ringer — "
+
+msgid "Alarm name..."
+msgstr "Alarmnamn..."
+
+msgid "Save Alarm"
+msgstr "Spara alarm"
+
+msgid "AM"
+msgstr "fm"
+
+msgid "PM"
+msgstr "em"
+
+msgid "Click any box to type exact time, or scroll with mouse wheel"
+msgstr "Klicka på valfri ruta för att ange exakt tid eller skrolla med mushjulet"
+
+msgid "Lap"
+msgstr "Varv"
+
+msgid "Reset"
+msgstr "Nollställ"
+
+msgid "Stop"
+msgstr "Stoppa"
+
+msgid "Start"
+msgstr "Starta"
+
+msgid "Laps"
+msgstr "Varv"
+
+msgid "Press Start and tap Lap to record splits"
+msgstr "Tryck på Starta och tryck på Varv för att registrera mellantider"
+
+msgid "Lap "
+msgstr "Varv "
+
+msgid "Time's Up!"
+msgstr "Tiden är ute!"
+
+msgid "Ends at "
+msgstr "Slutar kl. "
+
+msgid "Ready"
+msgstr "Redo"
+
+msgid "Custom"
+msgstr "Anpassad"
+
+msgid "Set Timer"
+msgstr "Ställ in timer"
+
+msgid "Pause"
+msgstr "Pausa"

@@ -1,0 +1,140 @@
+# VAXP Clock — lv_LV
+msgid ""
+msgstr ""
+"Project-Id-Version: clock 0.1.0\n"
+"Language: lv_LV\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Clock"
+msgstr "Pulkstenis"
+
+msgid "VAXP Clock — Alarm"
+msgstr "VAXP Pulkstenis — Modinātājs"
+
+msgid "File"
+msgstr "Fails"
+
+msgid "Add City / Alarm..."
+msgstr "Pievienot pilsētu / modinātāju..."
+
+msgid "Edit Mode"
+msgstr "Rediģēšanas režīms"
+
+msgid "Quit"
+msgstr "Iziet"
+
+msgid "View"
+msgstr "Skats"
+
+msgid "World Clock"
+msgstr "Pasaules pulkstenis"
+
+msgid "Alarms"
+msgstr "Modinātāji"
+
+msgid "Stopwatch"
+msgstr "Hronometrs"
+
+msgid "Timers"
+msgstr "Taimeri"
+
+msgid "Theme: System"
+msgstr "Motīvs: Sistēmas"
+
+msgid "Theme: Light"
+msgstr "Motīvs: Gaišs"
+
+msgid "Theme: Dark"
+msgstr "Motīvs: Tumšs"
+
+msgid "Theme: Live Monet"
+msgstr "Motīvs: Live Monet"
+
+msgid "Wake Up"
+msgstr "Pamošanās"
+
+msgid "Weekdays"
+msgstr "Darba dienās"
+
+msgid "Standup"
+msgstr "Rīta sapulce"
+
+msgid "Mon–Fri"
+msgstr "Pr–Pk"
+
+msgid "Wind Down"
+msgstr "Atpūta"
+
+msgid "Every day"
+msgstr "Katru dienu"
+
+msgid "Edit"
+msgstr "Rediģēt"
+
+msgid "Done"
+msgstr "Gatavs"
+
+msgid "Add City to World Clock"
+msgstr "Pievienot pilsētu pasaules pulkstenim"
+
+msgid "Stop Alarm"
+msgstr "Apturēt modinātāju"
+
+msgid "Alarm Ringing — "
+msgstr "Zvana modinātājs — "
+
+msgid "Alarm name..."
+msgstr "Modinātāja nosaukums..."
+
+msgid "Save Alarm"
+msgstr "Saglabāt modinātāju"
+
+msgid "AM"
+msgstr "AM"
+
+msgid "PM"
+msgstr "PM"
+
+msgid "Click any box to type exact time, or scroll with mouse wheel"
+msgstr "Noklikšķiniet uz jebkura lauka, lai ievadītu precīzu laiku, vai ritiniet ar peles ritenīti"
+
+msgid "Lap"
+msgstr "Aplis"
+
+msgid "Reset"
+msgstr "Atiestatīt"
+
+msgid "Stop"
+msgstr "Apturēt"
+
+msgid "Start"
+msgstr "Sākt"
+
+msgid "Laps"
+msgstr "Apļi"
+
+msgid "Press Start and tap Lap to record splits"
+msgstr "Nospiediet Sākt un pieskarieties Aplis, lai saglabātu starplaikus"
+
+msgid "Lap "
+msgstr "Aplis "
+
+msgid "Time's Up!"
+msgstr "Laiks ir beidzies!"
+
+msgid "Ends at "
+msgstr "Beidzas plkst. "
+
+msgid "Ready"
+msgstr "Gatavs"
+
+msgid "Custom"
+msgstr "Pielāgots"
+
+msgid "Set Timer"
+msgstr "Iestatīt taimeri"
+
+msgid "Pause"
+msgstr "Pauze"

@@ -1,0 +1,140 @@
+# VAXP Clock — nl_NL
+msgid ""
+msgstr ""
+"Project-Id-Version: clock 0.1.0\n"
+"Language: nl_NL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Clock"
+msgstr "Klok"
+
+msgid "VAXP Clock — Alarm"
+msgstr "VAXP Klok — Wekker"
+
+msgid "File"
+msgstr "Bestand"
+
+msgid "Add City / Alarm..."
+msgstr "Stad / wekker toevoegen..."
+
+msgid "Edit Mode"
+msgstr "Bewerkingsmodus"
+
+msgid "Quit"
+msgstr "Afsluiten"
+
+msgid "View"
+msgstr "Beeld"
+
+msgid "World Clock"
+msgstr "Wereldklok"
+
+msgid "Alarms"
+msgstr "Wekkers"
+
+msgid "Stopwatch"
+msgstr "Stopwatch"
+
+msgid "Timers"
+msgstr "Timers"
+
+msgid "Theme: System"
+msgstr "Thema: Systeem"
+
+msgid "Theme: Light"
+msgstr "Thema: Licht"
+
+msgid "Theme: Dark"
+msgstr "Thema: Donker"
+
+msgid "Theme: Live Monet"
+msgstr "Thema: Live Monet"
+
+msgid "Wake Up"
+msgstr "Wakker worden"
+
+msgid "Weekdays"
+msgstr "Werkdagen"
+
+msgid "Standup"
+msgstr "Dagstart"
+
+msgid "Mon–Fri"
+msgstr "Ma–Vr"
+
+msgid "Wind Down"
+msgstr "Ontspannen"
+
+msgid "Every day"
+msgstr "Elke dag"
+
+msgid "Edit"
+msgstr "Bewerken"
+
+msgid "Done"
+msgstr "Gereed"
+
+msgid "Add City to World Clock"
+msgstr "Stad toevoegen aan wereldklok"
+
+msgid "Stop Alarm"
+msgstr "Wekker stoppen"
+
+msgid "Alarm Ringing — "
+msgstr "Wekker gaat af — "
+
+msgid "Alarm name..."
+msgstr "Naam van wekker..."
+
+msgid "Save Alarm"
+msgstr "Wekker opslaan"
+
+msgid "AM"
+msgstr "AM"
+
+msgid "PM"
+msgstr "PM"
+
+msgid "Click any box to type exact time, or scroll with mouse wheel"
+msgstr "Klik op een vak om de exacte tijd in te voeren of scrol met het muiswiel"
+
+msgid "Lap"
+msgstr "Ronde"
+
+msgid "Reset"
+msgstr "Resetten"
+
+msgid "Stop"
+msgstr "Stoppen"
+
+msgid "Start"
+msgstr "Starten"
+
+msgid "Laps"
+msgstr "Rondes"
+
+msgid "Press Start and tap Lap to record splits"
+msgstr "Druk op Starten en tik op Ronde om tussentijden vast te leggen"
+
+msgid "Lap "
+msgstr "Ronde "
+
+msgid "Time's Up!"
+msgstr "Tijd is om!"
+
+msgid "Ends at "
+msgstr "Eindigt om "
+
+msgid "Ready"
+msgstr "Gereed"
+
+msgid "Custom"
+msgstr "Aangepast"
+
+msgid "Set Timer"
+msgstr "Timer instellen"
+
+msgid "Pause"
+msgstr "Pauzeren"

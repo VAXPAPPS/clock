@@ -1,0 +1,140 @@
+# VAXP Clock — pl_PL
+msgid ""
+msgstr ""
+"Project-Id-Version: clock 0.1.0\n"
+"Language: pl_PL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Clock"
+msgstr "Zegar"
+
+msgid "VAXP Clock — Alarm"
+msgstr "VAXP Zegar — Alarm"
+
+msgid "File"
+msgstr "Plik"
+
+msgid "Add City / Alarm..."
+msgstr "Dodaj miasto / alarm..."
+
+msgid "Edit Mode"
+msgstr "Tryb edycji"
+
+msgid "Quit"
+msgstr "Zakończ"
+
+msgid "View"
+msgstr "Widok"
+
+msgid "World Clock"
+msgstr "Zegar światowy"
+
+msgid "Alarms"
+msgstr "Alarmy"
+
+msgid "Stopwatch"
+msgstr "Stoper"
+
+msgid "Timers"
+msgstr "Minutniki"
+
+msgid "Theme: System"
+msgstr "Motyw: Systemowy"
+
+msgid "Theme: Light"
+msgstr "Motyw: Jasny"
+
+msgid "Theme: Dark"
+msgstr "Motyw: Ciemny"
+
+msgid "Theme: Live Monet"
+msgstr "Motyw: Żywy Monet"
+
+msgid "Wake Up"
+msgstr "Pobudka"
+
+msgid "Weekdays"
+msgstr "Dni robocze"
+
+msgid "Standup"
+msgstr "Poranne spotkanie"
+
+msgid "Mon–Fri"
+msgstr "Pn–Pt"
+
+msgid "Wind Down"
+msgstr "Odpoczynek"
+
+msgid "Every day"
+msgstr "Codziennie"
+
+msgid "Edit"
+msgstr "Edytuj"
+
+msgid "Done"
+msgstr "Gotowe"
+
+msgid "Add City to World Clock"
+msgstr "Dodaj miasto do zegara światowego"
+
+msgid "Stop Alarm"
+msgstr "Zatrzymaj alarm"
+
+msgid "Alarm Ringing — "
+msgstr "Alarm dzwoni — "
+
+msgid "Alarm name..."
+msgstr "Nazwa alarmu..."
+
+msgid "Save Alarm"
+msgstr "Zapisz alarm"
+
+msgid "AM"
+msgstr "AM"
+
+msgid "PM"
+msgstr "PM"
+
+msgid "Click any box to type exact time, or scroll with mouse wheel"
+msgstr "Kliknij dowolne pole, aby wpisać dokładny czas, lub przewiń kółkiem myszy"
+
+msgid "Lap"
+msgstr "Okrążenie"
+
+msgid "Reset"
+msgstr "Resetuj"
+
+msgid "Stop"
+msgstr "Zatrzymaj"
+
+msgid "Start"
+msgstr "Start"
+
+msgid "Laps"
+msgstr "Okrążenia"
+
+msgid "Press Start and tap Lap to record splits"
+msgstr "Naciśnij Start i stuknij Okrążenie, aby zapisać międzyczasy"
+
+msgid "Lap "
+msgstr "Okrążenie "
+
+msgid "Time's Up!"
+msgstr "Czas minął!"
+
+msgid "Ends at "
+msgstr "Kończy się o "
+
+msgid "Ready"
+msgstr "Gotowy"
+
+msgid "Custom"
+msgstr "Własny"
+
+msgid "Set Timer"
+msgstr "Ustaw minutnik"
+
+msgid "Pause"
+msgstr "Wstrzymaj"

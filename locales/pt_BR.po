@@ -1,0 +1,140 @@
+# VAXP Clock — pt_BR
+msgid ""
+msgstr ""
+"Project-Id-Version: clock 0.1.0\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Clock"
+msgstr "Relógio"
+
+msgid "VAXP Clock — Alarm"
+msgstr "Relógio VAXP — Alarme"
+
+msgid "File"
+msgstr "Arquivo"
+
+msgid "Add City / Alarm..."
+msgstr "Adicionar cidade / alarme..."
+
+msgid "Edit Mode"
+msgstr "Modo de edição"
+
+msgid "Quit"
+msgstr "Sair"
+
+msgid "View"
+msgstr "Exibir"
+
+msgid "World Clock"
+msgstr "Relógio mundial"
+
+msgid "Alarms"
+msgstr "Alarmes"
+
+msgid "Stopwatch"
+msgstr "Cronômetro"
+
+msgid "Timers"
+msgstr "Temporizadores"
+
+msgid "Theme: System"
+msgstr "Tema: Sistema"
+
+msgid "Theme: Light"
+msgstr "Tema: Claro"
+
+msgid "Theme: Dark"
+msgstr "Tema: Escuro"
+
+msgid "Theme: Live Monet"
+msgstr "Tema: Monet ao vivo"
+
+msgid "Wake Up"
+msgstr "Acordar"
+
+msgid "Weekdays"
+msgstr "Dias úteis"
+
+msgid "Standup"
+msgstr "Reunião diária"
+
+msgid "Mon–Fri"
+msgstr "Seg–Sex"
+
+msgid "Wind Down"
+msgstr "Relaxar"
+
+msgid "Every day"
+msgstr "Todos os dias"
+
+msgid "Edit"
+msgstr "Editar"
+
+msgid "Done"
+msgstr "Concluído"
+
+msgid "Add City to World Clock"
+msgstr "Adicionar cidade ao relógio mundial"
+
+msgid "Stop Alarm"
+msgstr "Parar alarme"
+
+msgid "Alarm Ringing — "
+msgstr "Alarme tocando — "
+
+msgid "Alarm name..."
+msgstr "Nome do alarme..."
+
+msgid "Save Alarm"
+msgstr "Salvar alarme"
+
+msgid "AM"
+msgstr "AM"
+
+msgid "PM"
+msgstr "PM"
+
+msgid "Click any box to type exact time, or scroll with mouse wheel"
+msgstr "Clique em qualquer caixa para digitar a hora exata ou role com a roda do mouse"
+
+msgid "Lap"
+msgstr "Volta"
+
+msgid "Reset"
+msgstr "Zerar"
+
+msgid "Stop"
+msgstr "Parar"
+
+msgid "Start"
+msgstr "Iniciar"
+
+msgid "Laps"
+msgstr "Voltas"
+
+msgid "Press Start and tap Lap to record splits"
+msgstr "Pressione Iniciar e toque em Volta para registrar parciais"
+
+msgid "Lap "
+msgstr "Volta "
+
+msgid "Time's Up!"
+msgstr "Tempo esgotado!"
+
+msgid "Ends at "
+msgstr "Termina às "
+
+msgid "Ready"
+msgstr "Pronto"
+
+msgid "Custom"
+msgstr "Personalizado"
+
+msgid "Set Timer"
+msgstr "Definir temporizador"
+
+msgid "Pause"
+msgstr "Pausar"

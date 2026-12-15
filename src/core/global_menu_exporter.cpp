@@ -2,6 +2,7 @@
 /// @brief Sovereign D-Bus Global Menu exporter implementation for VAXP Clock.
 
 #include "core/global_menu_exporter.hpp"
+#include "core/i18n.hpp"
 
 #include <chrono>
 #include <cstring>
@@ -114,24 +115,24 @@ MenuNode build_menu_tree(const GlobalMenuState& st) {
     root.id = 0;
 
     // 1. File
-    root.children.push_back(make_sub(1, "File", {
-        make_item(101, "Add City / Alarm...", A::AddItem,    {"Control", "N"}),
-        make_item(102, "Edit Mode",           A::ToggleEdit, {"Control", "E"}, true, true, st.edit_mode),
+    root.children.push_back(make_sub(1, i18n::tr("File"), {
+        make_item(101, i18n::tr("Add City / Alarm..."), A::AddItem,    {"Control", "N"}),
+        make_item(102, i18n::tr("Edit Mode"),           A::ToggleEdit, {"Control", "E"}, true, true, st.edit_mode),
         make_sep(190),
-        make_item(103, "Quit",                A::QuitApp,    {"Control", "Q"}),
+        make_item(103, i18n::tr("Quit"),                A::QuitApp,    {"Control", "Q"}),
     }));
 
     // 2. View
-    root.children.push_back(make_sub(2, "View", {
-        make_item(201, "World Clock",        A::TabWorldClock, {"Control", "1"}, true, true, st.current_tab == 0),
-        make_item(202, "Alarms",             A::TabAlarms,     {"Control", "2"}, true, true, st.current_tab == 1),
-        make_item(203, "Stopwatch",          A::TabStopwatch,  {"Control", "3"}, true, true, st.current_tab == 2),
-        make_item(204, "Timers",             A::TabTimers,     {"Control", "4"}, true, true, st.current_tab == 3),
+    root.children.push_back(make_sub(2, i18n::tr("View"), {
+        make_item(201, i18n::tr("World Clock"),        A::TabWorldClock, {"Control", "1"}, true, true, st.current_tab == 0),
+        make_item(202, i18n::tr("Alarms"),             A::TabAlarms,     {"Control", "2"}, true, true, st.current_tab == 1),
+        make_item(203, i18n::tr("Stopwatch"),          A::TabStopwatch,  {"Control", "3"}, true, true, st.current_tab == 2),
+        make_item(204, i18n::tr("Timers"),             A::TabTimers,     {"Control", "4"}, true, true, st.current_tab == 3),
         make_sep(290),
-        make_item(210, "Theme: System",      A::ThemeSystem,   {}, true, true, st.theme_mode == 0),
-        make_item(211, "Theme: Light",       A::ThemeLight,    {}, true, true, st.theme_mode == 1),
-        make_item(212, "Theme: Dark",        A::ThemeDark,     {}, true, true, st.theme_mode == 2),
-        make_item(213, "Theme: Live Monet",  A::ThemeLive,     {}, true, true, st.theme_mode == 3),
+        make_item(210, i18n::tr("Theme: System"),      A::ThemeSystem,   {}, true, true, st.theme_mode == 0),
+        make_item(211, i18n::tr("Theme: Light"),       A::ThemeLight,    {}, true, true, st.theme_mode == 1),
+        make_item(212, i18n::tr("Theme: Dark"),        A::ThemeDark,     {}, true, true, st.theme_mode == 2),
+        make_item(213, i18n::tr("Theme: Live Monet"),  A::ThemeLive,     {}, true, true, st.theme_mode == 3),
     }));
 
     return root;

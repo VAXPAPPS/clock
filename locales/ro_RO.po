@@ -1,0 +1,140 @@
+# VAXP Clock — ro_RO
+msgid ""
+msgstr ""
+"Project-Id-Version: clock 0.1.0\n"
+"Language: ro_RO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Clock"
+msgstr "Ceas"
+
+msgid "VAXP Clock — Alarm"
+msgstr "VAXP Ceas — Alarmă"
+
+msgid "File"
+msgstr "Fișier"
+
+msgid "Add City / Alarm..."
+msgstr "Adaugă oraș / alarmă..."
+
+msgid "Edit Mode"
+msgstr "Mod editare"
+
+msgid "Quit"
+msgstr "Ieșire"
+
+msgid "View"
+msgstr "Vizualizare"
+
+msgid "World Clock"
+msgstr "Ceas mondial"
+
+msgid "Alarms"
+msgstr "Alarme"
+
+msgid "Stopwatch"
+msgstr "Cronometru"
+
+msgid "Timers"
+msgstr "Temporizatoare"
+
+msgid "Theme: System"
+msgstr "Temă: Sistem"
+
+msgid "Theme: Light"
+msgstr "Temă: Luminoasă"
+
+msgid "Theme: Dark"
+msgstr "Temă: Întunecată"
+
+msgid "Theme: Live Monet"
+msgstr "Temă: Live Monet"
+
+msgid "Wake Up"
+msgstr "Trezire"
+
+msgid "Weekdays"
+msgstr "Zile lucrătoare"
+
+msgid "Standup"
+msgstr "Ședință zilnică"
+
+msgid "Mon–Fri"
+msgstr "Lun–Vin"
+
+msgid "Wind Down"
+msgstr "Relaxare"
+
+msgid "Every day"
+msgstr "În fiecare zi"
+
+msgid "Edit"
+msgstr "Editează"
+
+msgid "Done"
+msgstr "Gata"
+
+msgid "Add City to World Clock"
+msgstr "Adaugă oraș la ceasul mondial"
+
+msgid "Stop Alarm"
+msgstr "Oprește alarma"
+
+msgid "Alarm Ringing — "
+msgstr "Alarma sună — "
+
+msgid "Alarm name..."
+msgstr "Numele alarmei..."
+
+msgid "Save Alarm"
+msgstr "Salvează alarma"
+
+msgid "AM"
+msgstr "AM"
+
+msgid "PM"
+msgstr "PM"
+
+msgid "Click any box to type exact time, or scroll with mouse wheel"
+msgstr "Faceți clic pe orice casetă pentru a introduce ora exactă sau derulați cu rotița mouse-ului"
+
+msgid "Lap"
+msgstr "Tur"
+
+msgid "Reset"
+msgstr "Resetează"
+
+msgid "Stop"
+msgstr "Oprește"
+
+msgid "Start"
+msgstr "Pornește"
+
+msgid "Laps"
+msgstr "Tururi"
+
+msgid "Press Start and tap Lap to record splits"
+msgstr "Apăsați Pornește și atingeți Tur pentru a înregistra timpi intermediari"
+
+msgid "Lap "
+msgstr "Tur "
+
+msgid "Time's Up!"
+msgstr "Timpul a expirat!"
+
+msgid "Ends at "
+msgstr "Se termină la "
+
+msgid "Ready"
+msgstr "Pregătit"
+
+msgid "Custom"
+msgstr "Personalizat"
+
+msgid "Set Timer"
+msgstr "Setează temporizatorul"
+
+msgid "Pause"
+msgstr "Pauză"

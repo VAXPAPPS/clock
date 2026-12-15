@@ -1,0 +1,140 @@
+# VAXP Clock — az_AZ
+msgid ""
+msgstr ""
+"Project-Id-Version: clock 0.1.0\n"
+"Language: az_AZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Clock"
+msgstr "Saat"
+
+msgid "VAXP Clock — Alarm"
+msgstr "VAXP Saat — Zəngli saat"
+
+msgid "File"
+msgstr "Fayl"
+
+msgid "Add City / Alarm..."
+msgstr "Şəhər / Zəngli saat əlavə et..."
+
+msgid "Edit Mode"
+msgstr "Redaktə rejimi"
+
+msgid "Quit"
+msgstr "Çıxış"
+
+msgid "View"
+msgstr "Görünüş"
+
+msgid "World Clock"
+msgstr "Dünya saatı"
+
+msgid "Alarms"
+msgstr "Zəngli saatlar"
+
+msgid "Stopwatch"
+msgstr "Saniyəölçən"
+
+msgid "Timers"
+msgstr "Taymerlər"
+
+msgid "Theme: System"
+msgstr "Tema: Sistem"
+
+msgid "Theme: Light"
+msgstr "Tema: Açıq"
+
+msgid "Theme: Dark"
+msgstr "Tema: Tünd"
+
+msgid "Theme: Live Monet"
+msgstr "Tema: Canlı Monet"
+
+msgid "Wake Up"
+msgstr "Oyanış"
+
+msgid "Weekdays"
+msgstr "İş günləri"
+
+msgid "Standup"
+msgstr "Gündəlik toplantı"
+
+msgid "Mon–Fri"
+msgstr "B.e–C."
+
+msgid "Wind Down"
+msgstr "İstirahət"
+
+msgid "Every day"
+msgstr "Hər gün"
+
+msgid "Edit"
+msgstr "Redaktə et"
+
+msgid "Done"
+msgstr "Hazırdır"
+
+msgid "Add City to World Clock"
+msgstr "Dünya saatına şəhər əlavə et"
+
+msgid "Stop Alarm"
+msgstr "Zəngi dayandır"
+
+msgid "Alarm Ringing — "
+msgstr "Zəng çalır — "
+
+msgid "Alarm name..."
+msgstr "Zəngli saatın adı..."
+
+msgid "Save Alarm"
+msgstr "Zəngli saatı yadda saxla"
+
+msgid "AM"
+msgstr "AM"
+
+msgid "PM"
+msgstr "PM"
+
+msgid "Click any box to type exact time, or scroll with mouse wheel"
+msgstr "Dəqiq vaxtı yazmaq üçün istənilən xanaya klikləyin və ya siçan təkərini fırladın"
+
+msgid "Lap"
+msgstr "Dövrə"
+
+msgid "Reset"
+msgstr "Sıfırla"
+
+msgid "Stop"
+msgstr "Dayandır"
+
+msgid "Start"
+msgstr "Başlat"
+
+msgid "Laps"
+msgstr "Dövrələr"
+
+msgid "Press Start and tap Lap to record splits"
+msgstr "Aralıqları qeyd etmək üçün Başlat və Dövrə düymələrinə basın"
+
+msgid "Lap "
+msgstr "Dövrə "
+
+msgid "Time's Up!"
+msgstr "Vaxt bitdi!"
+
+msgid "Ends at "
+msgstr "Bitmə vaxtı: "
+
+msgid "Ready"
+msgstr "Hazırdır"
+
+msgid "Custom"
+msgstr "Fərdi"
+
+msgid "Set Timer"
+msgstr "Taymer qur"
+
+msgid "Pause"
+msgstr "Fasilə"

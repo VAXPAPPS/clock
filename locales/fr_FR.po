@@ -1,0 +1,140 @@
+# VAXP Clock — fr_FR
+msgid ""
+msgstr ""
+"Project-Id-Version: clock 0.1.0\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Clock"
+msgstr "Horloge"
+
+msgid "VAXP Clock — Alarm"
+msgstr "Horloge VAXP — Alarme"
+
+msgid "File"
+msgstr "Fichier"
+
+msgid "Add City / Alarm..."
+msgstr "Ajouter une ville / alarme..."
+
+msgid "Edit Mode"
+msgstr "Mode édition"
+
+msgid "Quit"
+msgstr "Quitter"
+
+msgid "View"
+msgstr "Affichage"
+
+msgid "World Clock"
+msgstr "Horloge mondiale"
+
+msgid "Alarms"
+msgstr "Alarmes"
+
+msgid "Stopwatch"
+msgstr "Chronomètre"
+
+msgid "Timers"
+msgstr "Minuteurs"
+
+msgid "Theme: System"
+msgstr "Thème : Système"
+
+msgid "Theme: Light"
+msgstr "Thème : Clair"
+
+msgid "Theme: Dark"
+msgstr "Thème : Sombre"
+
+msgid "Theme: Live Monet"
+msgstr "Thème : Monet en direct"
+
+msgid "Wake Up"
+msgstr "Réveil"
+
+msgid "Weekdays"
+msgstr "Jours ouvrés"
+
+msgid "Standup"
+msgstr "Point quotidien"
+
+msgid "Mon–Fri"
+msgstr "Lun–Ven"
+
+msgid "Wind Down"
+msgstr "Détente"
+
+msgid "Every day"
+msgstr "Tous les jours"
+
+msgid "Edit"
+msgstr "Modifier"
+
+msgid "Done"
+msgstr "Terminé"
+
+msgid "Add City to World Clock"
+msgstr "Ajouter une ville à l'horloge mondiale"
+
+msgid "Stop Alarm"
+msgstr "Arrêter l'alarme"
+
+msgid "Alarm Ringing — "
+msgstr "Alarme en cours — "
+
+msgid "Alarm name..."
+msgstr "Nom de l'alarme..."
+
+msgid "Save Alarm"
+msgstr "Enregistrer l'alarme"
+
+msgid "AM"
+msgstr "AM"
+
+msgid "PM"
+msgstr "PM"
+
+msgid "Click any box to type exact time, or scroll with mouse wheel"
+msgstr "Cliquez sur une case pour saisir l'heure exacte ou faites défiler avec la molette"
+
+msgid "Lap"
+msgstr "Tour"
+
+msgid "Reset"
+msgstr "Réinitialiser"
+
+msgid "Stop"
+msgstr "Arrêter"
+
+msgid "Start"
+msgstr "Démarrer"
+
+msgid "Laps"
+msgstr "Tours"
+
+msgid "Press Start and tap Lap to record splits"
+msgstr "Appuyez sur Démarrer puis sur Tour pour enregistrer les temps"
+
+msgid "Lap "
+msgstr "Tour "
+
+msgid "Time's Up!"
+msgstr "Temps écoulé !"
+
+msgid "Ends at "
+msgstr "Se termine à "
+
+msgid "Ready"
+msgstr "Prêt"
+
+msgid "Custom"
+msgstr "Personnalisé"
+
+msgid "Set Timer"
+msgstr "Régler le minuteur"
+
+msgid "Pause"
+msgstr "Pause"

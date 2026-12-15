@@ -1,0 +1,140 @@
+# VAXP Clock — fil_PH
+msgid ""
+msgstr ""
+"Project-Id-Version: clock 0.1.0\n"
+"Language: fil_PH\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Clock"
+msgstr "Orasan"
+
+msgid "VAXP Clock — Alarm"
+msgstr "VAXP Orasan — Alarma"
+
+msgid "File"
+msgstr "File"
+
+msgid "Add City / Alarm..."
+msgstr "Magdagdag ng Lungsod / Alarma..."
+
+msgid "Edit Mode"
+msgstr "Edit Mode"
+
+msgid "Quit"
+msgstr "Isara"
+
+msgid "View"
+msgstr "Tingnan"
+
+msgid "World Clock"
+msgstr "World Clock"
+
+msgid "Alarms"
+msgstr "Mga Alarma"
+
+msgid "Stopwatch"
+msgstr "Stopwatch"
+
+msgid "Timers"
+msgstr "Mga Timer"
+
+msgid "Theme: System"
+msgstr "Tema: Sistema"
+
+msgid "Theme: Light"
+msgstr "Tema: Maliwanag"
+
+msgid "Theme: Dark"
+msgstr "Tema: Madilim"
+
+msgid "Theme: Live Monet"
+msgstr "Tema: Live Monet"
+
+msgid "Wake Up"
+msgstr "Gising Na"
+
+msgid "Weekdays"
+msgstr "Mga Araw ng Pasok"
+
+msgid "Standup"
+msgstr "Standup"
+
+msgid "Mon–Fri"
+msgstr "Lun–Biy"
+
+msgid "Wind Down"
+msgstr "Pahinga"
+
+msgid "Every day"
+msgstr "Araw-araw"
+
+msgid "Edit"
+msgstr "I-edit"
+
+msgid "Done"
+msgstr "Tapos na"
+
+msgid "Add City to World Clock"
+msgstr "Magdagdag ng Lungsod sa World Clock"
+
+msgid "Stop Alarm"
+msgstr "Ihinto ang Alarma"
+
+msgid "Alarm Ringing — "
+msgstr "Tumutunog ang Alarma — "
+
+msgid "Alarm name..."
+msgstr "Pangalan ng alarma..."
+
+msgid "Save Alarm"
+msgstr "I-save ang Alarma"
+
+msgid "AM"
+msgstr "AM"
+
+msgid "PM"
+msgstr "PM"
+
+msgid "Click any box to type exact time, or scroll with mouse wheel"
+msgstr "I-click ang kahon upang i-type ang eksaktong oras, o mag-scroll gamit ang mouse wheel"
+
+msgid "Lap"
+msgstr "Lap"
+
+msgid "Reset"
+msgstr "I-reset"
+
+msgid "Stop"
+msgstr "Ihinto"
+
+msgid "Start"
+msgstr "Simulan"
+
+msgid "Laps"
+msgstr "Mga Lap"
+
+msgid "Press Start and tap Lap to record splits"
+msgstr "Pindutin ang Simulan at i-tap ang Lap upang magtala ng oras"
+
+msgid "Lap "
+msgstr "Lap "
+
+msgid "Time's Up!"
+msgstr "Tapos na ang Oras!"
+
+msgid "Ends at "
+msgstr "Matatapos sa "
+
+msgid "Ready"
+msgstr "Handa na"
+
+msgid "Custom"
+msgstr "Custom"
+
+msgid "Set Timer"
+msgstr "Itakda ang Timer"
+
+msgid "Pause"
+msgstr "I-pause"

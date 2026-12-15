@@ -1,0 +1,140 @@
+# VAXP Clock — sr_RS
+msgid ""
+msgstr ""
+"Project-Id-Version: clock 0.1.0\n"
+"Language: sr_RS\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Clock"
+msgstr "Сат"
+
+msgid "VAXP Clock — Alarm"
+msgstr "VAXP Сат — Аларм"
+
+msgid "File"
+msgstr "Датотека"
+
+msgid "Add City / Alarm..."
+msgstr "Додај град / аларм..."
+
+msgid "Edit Mode"
+msgstr "Режим уређивања"
+
+msgid "Quit"
+msgstr "Излаз"
+
+msgid "View"
+msgstr "Приказ"
+
+msgid "World Clock"
+msgstr "Светски сат"
+
+msgid "Alarms"
+msgstr "Аларми"
+
+msgid "Stopwatch"
+msgstr "Штоперица"
+
+msgid "Timers"
+msgstr "Тајмери"
+
+msgid "Theme: System"
+msgstr "Тема: Системска"
+
+msgid "Theme: Light"
+msgstr "Тема: Светла"
+
+msgid "Theme: Dark"
+msgstr "Тема: Тамна"
+
+msgid "Theme: Live Monet"
+msgstr "Тема: Живи Моне"
+
+msgid "Wake Up"
+msgstr "Буђење"
+
+msgid "Weekdays"
+msgstr "Радни дани"
+
+msgid "Standup"
+msgstr "Јутарњи састанак"
+
+msgid "Mon–Fri"
+msgstr "Пон–Пет"
+
+msgid "Wind Down"
+msgstr "Опуштање"
+
+msgid "Every day"
+msgstr "Сваког дана"
+
+msgid "Edit"
+msgstr "Уреди"
+
+msgid "Done"
+msgstr "Готово"
+
+msgid "Add City to World Clock"
+msgstr "Додај град у светски сат"
+
+msgid "Stop Alarm"
+msgstr "Заустави аларм"
+
+msgid "Alarm Ringing — "
+msgstr "Аларм звони — "
+
+msgid "Alarm name..."
+msgstr "Назив аларма..."
+
+msgid "Save Alarm"
+msgstr "Сачувај аларм"
+
+msgid "AM"
+msgstr "AM"
+
+msgid "PM"
+msgstr "PM"
+
+msgid "Click any box to type exact time, or scroll with mouse wheel"
+msgstr "Кликните на било које поље да унесете тачно време или скролујте точкићем миша"
+
+msgid "Lap"
+msgstr "Круг"
+
+msgid "Reset"
+msgstr "Ресетуј"
+
+msgid "Stop"
+msgstr "Заустави"
+
+msgid "Start"
+msgstr "Покрени"
+
+msgid "Laps"
+msgstr "Кругови"
+
+msgid "Press Start and tap Lap to record splits"
+msgstr "Притисните Покрени и додирните Круг да забележите пролазна времена"
+
+msgid "Lap "
+msgstr "Круг "
+
+msgid "Time's Up!"
+msgstr "Време је истекло!"
+
+msgid "Ends at "
+msgstr "Завршава се у "
+
+msgid "Ready"
+msgstr "Спремно"
+
+msgid "Custom"
+msgstr "Прилагођено"
+
+msgid "Set Timer"
+msgstr "Подеси тајмер"
+
+msgid "Pause"
+msgstr "Пауза"

@@ -1,0 +1,140 @@
+# VAXP Clock — en_US
+msgid ""
+msgstr ""
+"Project-Id-Version: clock 0.1.0\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Clock"
+msgstr "Clock"
+
+msgid "VAXP Clock — Alarm"
+msgstr "VAXP Clock — Alarm"
+
+msgid "File"
+msgstr "File"
+
+msgid "Add City / Alarm..."
+msgstr "Add City / Alarm..."
+
+msgid "Edit Mode"
+msgstr "Edit Mode"
+
+msgid "Quit"
+msgstr "Quit"
+
+msgid "View"
+msgstr "View"
+
+msgid "World Clock"
+msgstr "World Clock"
+
+msgid "Alarms"
+msgstr "Alarms"
+
+msgid "Stopwatch"
+msgstr "Stopwatch"
+
+msgid "Timers"
+msgstr "Timers"
+
+msgid "Theme: System"
+msgstr "Theme: System"
+
+msgid "Theme: Light"
+msgstr "Theme: Light"
+
+msgid "Theme: Dark"
+msgstr "Theme: Dark"
+
+msgid "Theme: Live Monet"
+msgstr "Theme: Live Monet"
+
+msgid "Wake Up"
+msgstr "Wake Up"
+
+msgid "Weekdays"
+msgstr "Weekdays"
+
+msgid "Standup"
+msgstr "Standup"
+
+msgid "Mon–Fri"
+msgstr "Mon–Fri"
+
+msgid "Wind Down"
+msgstr "Wind Down"
+
+msgid "Every day"
+msgstr "Every day"
+
+msgid "Edit"
+msgstr "Edit"
+
+msgid "Done"
+msgstr "Done"
+
+msgid "Add City to World Clock"
+msgstr "Add City to World Clock"
+
+msgid "Stop Alarm"
+msgstr "Stop Alarm"
+
+msgid "Alarm Ringing — "
+msgstr "Alarm Ringing — "
+
+msgid "Alarm name..."
+msgstr "Alarm name..."
+
+msgid "Save Alarm"
+msgstr "Save Alarm"
+
+msgid "AM"
+msgstr "AM"
+
+msgid "PM"
+msgstr "PM"
+
+msgid "Click any box to type exact time, or scroll with mouse wheel"
+msgstr "Click any box to type exact time, or scroll with mouse wheel"
+
+msgid "Lap"
+msgstr "Lap"
+
+msgid "Reset"
+msgstr "Reset"
+
+msgid "Stop"
+msgstr "Stop"
+
+msgid "Start"
+msgstr "Start"
+
+msgid "Laps"
+msgstr "Laps"
+
+msgid "Press Start and tap Lap to record splits"
+msgstr "Press Start and tap Lap to record splits"
+
+msgid "Lap "
+msgstr "Lap "
+
+msgid "Time's Up!"
+msgstr "Time's Up!"
+
+msgid "Ends at "
+msgstr "Ends at "
+
+msgid "Ready"
+msgstr "Ready"
+
+msgid "Custom"
+msgstr "Custom"
+
+msgid "Set Timer"
+msgstr "Set Timer"
+
+msgid "Pause"
+msgstr "Pause"

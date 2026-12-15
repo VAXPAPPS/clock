@@ -1,0 +1,140 @@
+# VAXP Clock — hu_HU
+msgid ""
+msgstr ""
+"Project-Id-Version: clock 0.1.0\n"
+"Language: hu_HU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Clock"
+msgstr "Óra"
+
+msgid "VAXP Clock — Alarm"
+msgstr "VAXP Óra — Ébresztő"
+
+msgid "File"
+msgstr "Fájl"
+
+msgid "Add City / Alarm..."
+msgstr "Város / ébresztő hozzáadása..."
+
+msgid "Edit Mode"
+msgstr "Szerkesztési mód"
+
+msgid "Quit"
+msgstr "Kilépés"
+
+msgid "View"
+msgstr "Nézet"
+
+msgid "World Clock"
+msgstr "Világóra"
+
+msgid "Alarms"
+msgstr "Ébresztők"
+
+msgid "Stopwatch"
+msgstr "Stopper"
+
+msgid "Timers"
+msgstr "Időzítők"
+
+msgid "Theme: System"
+msgstr "Téma: Rendszer"
+
+msgid "Theme: Light"
+msgstr "Téma: Világos"
+
+msgid "Theme: Dark"
+msgstr "Téma: Sötét"
+
+msgid "Theme: Live Monet"
+msgstr "Téma: Élő Monet"
+
+msgid "Wake Up"
+msgstr "Ébredés"
+
+msgid "Weekdays"
+msgstr "Hétköznapok"
+
+msgid "Standup"
+msgstr "Reggeli megbeszélés"
+
+msgid "Mon–Fri"
+msgstr "H–P"
+
+msgid "Wind Down"
+msgstr "Pihenés"
+
+msgid "Every day"
+msgstr "Minden nap"
+
+msgid "Edit"
+msgstr "Szerkesztés"
+
+msgid "Done"
+msgstr "Kész"
+
+msgid "Add City to World Clock"
+msgstr "Város hozzáadása a világórához"
+
+msgid "Stop Alarm"
+msgstr "Ébresztő leállítása"
+
+msgid "Alarm Ringing — "
+msgstr "Ébresztő szól — "
+
+msgid "Alarm name..."
+msgstr "Ébresztő neve..."
+
+msgid "Save Alarm"
+msgstr "Ébresztő mentése"
+
+msgid "AM"
+msgstr "de."
+
+msgid "PM"
+msgstr "du."
+
+msgid "Click any box to type exact time, or scroll with mouse wheel"
+msgstr "Kattintson bármelyik mezőbe a pontos idő megadásához, vagy görgessen az egérrel"
+
+msgid "Lap"
+msgstr "Kör"
+
+msgid "Reset"
+msgstr "Nullázás"
+
+msgid "Stop"
+msgstr "Leállítás"
+
+msgid "Start"
+msgstr "Indítás"
+
+msgid "Laps"
+msgstr "Körök"
+
+msgid "Press Start and tap Lap to record splits"
+msgstr "Nyomja meg az Indítás, majd a Kör gombot a részidők rögzítéséhez"
+
+msgid "Lap "
+msgstr "Kör "
+
+msgid "Time's Up!"
+msgstr "Lejárt az idő!"
+
+msgid "Ends at "
+msgstr "Vége: "
+
+msgid "Ready"
+msgstr "Kész"
+
+msgid "Custom"
+msgstr "Egyéni"
+
+msgid "Set Timer"
+msgstr "Időzítő beállítása"
+
+msgid "Pause"
+msgstr "Szünet"

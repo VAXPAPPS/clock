@@ -1,0 +1,140 @@
+# VAXP Clock — da_DK
+msgid ""
+msgstr ""
+"Project-Id-Version: clock 0.1.0\n"
+"Language: da_DK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Clock"
+msgstr "Ur"
+
+msgid "VAXP Clock — Alarm"
+msgstr "VAXP Ur — Alarm"
+
+msgid "File"
+msgstr "Filer"
+
+msgid "Add City / Alarm..."
+msgstr "Tilføj by / alarm..."
+
+msgid "Edit Mode"
+msgstr "Redigeringstilstand"
+
+msgid "Quit"
+msgstr "Afslut"
+
+msgid "View"
+msgstr "Vis"
+
+msgid "World Clock"
+msgstr "Verdensur"
+
+msgid "Alarms"
+msgstr "Alarmer"
+
+msgid "Stopwatch"
+msgstr "Stopur"
+
+msgid "Timers"
+msgstr "Timere"
+
+msgid "Theme: System"
+msgstr "Tema: System"
+
+msgid "Theme: Light"
+msgstr "Tema: Lyst"
+
+msgid "Theme: Dark"
+msgstr "Tema: Mørkt"
+
+msgid "Theme: Live Monet"
+msgstr "Tema: Live Monet"
+
+msgid "Wake Up"
+msgstr "Vågn op"
+
+msgid "Weekdays"
+msgstr "Hverdage"
+
+msgid "Standup"
+msgstr "Morgenmøde"
+
+msgid "Mon–Fri"
+msgstr "Man–Fre"
+
+msgid "Wind Down"
+msgstr "Afslapning"
+
+msgid "Every day"
+msgstr "Hver dag"
+
+msgid "Edit"
+msgstr "Rediger"
+
+msgid "Done"
+msgstr "Færdig"
+
+msgid "Add City to World Clock"
+msgstr "Tilføj by til verdensur"
+
+msgid "Stop Alarm"
+msgstr "Stop alarm"
+
+msgid "Alarm Ringing — "
+msgstr "Alarmen ringer — "
+
+msgid "Alarm name..."
+msgstr "Alarmnavn..."
+
+msgid "Save Alarm"
+msgstr "Gem alarm"
+
+msgid "AM"
+msgstr "AM"
+
+msgid "PM"
+msgstr "PM"
+
+msgid "Click any box to type exact time, or scroll with mouse wheel"
+msgstr "Klik på et felt for at indtaste præcis tid, eller rul med musehjulet"
+
+msgid "Lap"
+msgstr "Omgang"
+
+msgid "Reset"
+msgstr "Nulstil"
+
+msgid "Stop"
+msgstr "Stop"
+
+msgid "Start"
+msgstr "Start"
+
+msgid "Laps"
+msgstr "Omgange"
+
+msgid "Press Start and tap Lap to record splits"
+msgstr "Tryk på Start og tryk på Omgang for at registrere mellemtider"
+
+msgid "Lap "
+msgstr "Omgang "
+
+msgid "Time's Up!"
+msgstr "Tiden er gået!"
+
+msgid "Ends at "
+msgstr "Slutter kl. "
+
+msgid "Ready"
+msgstr "Klar"
+
+msgid "Custom"
+msgstr "Tilpasset"
+
+msgid "Set Timer"
+msgstr "Indstil timer"
+
+msgid "Pause"
+msgstr "Pause"

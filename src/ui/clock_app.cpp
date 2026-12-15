@@ -5,6 +5,7 @@
 #include "ui/clock_dials.hpp"
 #include "core/clock_engine.hpp"
 #include "core/global_menu_exporter.hpp"
+#include "core/i18n.hpp"
 
 #include "enki/animation/ticker.hpp"
 #include "enki/app/app.hpp"
@@ -38,6 +39,11 @@ namespace vclock {
 using namespace enki;
 
 namespace {
+
+std::vector<WidgetPtr> maybeMirror(std::vector<WidgetPtr> items, bool rtl) {
+    if (rtl) std::reverse(items.begin(), items.end());
+    return items;
+}
 
 // ── 1. Spring-Animated Sovereign Pill Segmented Control (with velocity stretch) ──
 
@@ -144,7 +150,8 @@ public:
         const float total_w = static_cast<float>(count) * seg_w + pad * 2.0f;
         const bool dark = w->theme.is_dark;
 
-        const float pos = plate_pos_;
+        const bool rtl = i18n::is_rtl();
+        const float pos = rtl ? (static_cast<float>(std::max(0, count - 1)) - plate_pos_) : plate_pos_;
         const float str = plate_stretch_;
         const Color track_bg  = dark ? 0x18FFFFFF : 0x0E000000;
         const Color plate_bg  = dark ? w->theme.control_plate : 0xFFFFFFFF;
@@ -200,7 +207,7 @@ public:
             .child = row({
                 .align_items = Align::Center,
                 .height = 100_pct,
-                .children = std::move(labels),
+                .children = maybeMirror(std::move(labels), rtl),
             }),
         });
 
@@ -884,7 +891,7 @@ public:
             .align = Alignment::Center,
             .height = 26_px,
             .padding = StyleInsets::symmetric(0_px, 12_px),
-            .child = text(edit_mode_ ? "Done" : "Edit", {
+            .child = text(edit_mode_ ? i18n::tr("Done") : i18n::tr("Edit"), {
                 .color = edit_mode_ ? 0xFFFFFFFF : theme.text,
                 .font_size = 12.0f,
                 .font_weight = FontWeight::Medium,
@@ -896,10 +903,10 @@ public:
             .gap = 6.0f,
             .width = 86_px,
             .height = 100_pct,
-            .children = {
+            .children = maybeMirror({
                 std::make_shared<GestureDetector>(add_gp),
                 std::make_shared<GestureDetector>(edit_gp),
-            },
+            }, i18n::is_rtl()),
         });
     }
 
@@ -951,7 +958,7 @@ public:
                     .gap = 10.0f,
                     .width = 100_pct,
                     .children = {
-                        text("Add City to World Clock", {
+                        text(i18n::tr("Add City to World Clock"), {
                             .color = theme.text, .font_size = 14.0f, .font_weight = FontWeight::Bold,
                         }),
                         wrap({
@@ -1060,7 +1067,7 @@ public:
                 .align_items = Align::Start,
                 .gap = card_gap,
                 .width = 100_pct,
-                .children = std::move(row_cards),
+                .children = maybeMirror(std::move(row_cards), i18n::is_rtl()),
             }));
         }
 
@@ -1093,7 +1100,7 @@ public:
                 .color = 0xFFFF453A,
                 .border_radius = BorderRadius::circular(9.0f),
                 .padding = StyleInsets::symmetric(6_px, 14_px),
-                .child = text("Stop Alarm", {.color = 0xFFFFFFFF, .font_size = 12.5f, .font_weight = FontWeight::SemiBold}),
+                .child = text(i18n::tr("Stop Alarm"), {.color = 0xFFFFFFFF, .font_size = 12.5f, .font_weight = FontWeight::SemiBold}),
             });
 
             items.push_back(container({
@@ -1107,12 +1114,12 @@ public:
                     .justify_content = Justify::SpaceBetween,
                     .align_items = Align::Center,
                     .width = 100_pct,
-                    .children = {
-                        text("Alarm Ringing — " + ringing_alarm_label_, {
+                    .children = maybeMirror({
+                        text(i18n::tr("Alarm Ringing — ") + ringing_alarm_label_, {
                             .color = theme.text, .font_size = 14.5f, .font_weight = FontWeight::Bold,
                         }),
                         std::make_shared<GestureDetector>(stop_gp),
-                    },
+                    }, i18n::is_rtl()),
                 }),
             }));
         }
@@ -1214,7 +1221,7 @@ public:
                 .width = 200_px,
                 .height = 32_px,
                 .padding = StyleInsets::symmetric(0_px, 10_px),
-                .child = text(alarm_label_str_.empty() ? "Alarm name..." : (alarm_label_str_ + (focused_field_ == 3 ? "|" : "")), {
+                .child = text(alarm_label_str_.empty() ? i18n::tr("Alarm name...") : (alarm_label_str_ + (focused_field_ == 3 ? "|" : "")), {
                     .color = alarm_label_str_.empty() ? theme.disabled_text : theme.text,
                     .font_size = 12.5f,
                 }),
@@ -1252,7 +1259,7 @@ public:
                 .color = 0xFFFF9500,
                 .border_radius = BorderRadius::circular(10.0f),
                 .padding = StyleInsets::symmetric(8_px, 18_px),
-                .child = text("Save Alarm", {.color = 0xFFFFFFFF, .font_size = 12.5f, .font_weight = FontWeight::SemiBold}),
+                .child = text(i18n::tr("Save Alarm"), {.color = 0xFFFFFFFF, .font_size = 12.5f, .font_weight = FontWeight::SemiBold}),
             });
 
             items.push_back(container({
@@ -1279,7 +1286,7 @@ public:
                                     .margin = StyleInsets::only(0_px, 0_px, 12_px, 6_px),
                                     .child = column({
                                         .gap = 5.0f,
-                                        .children = { makeAmPm("AM", false), makeAmPm("PM", true) },
+                                        .children = { makeAmPm(i18n::tr("AM"), false), makeAmPm(i18n::tr("PM"), true) },
                                     }),
                                 }),
                             },
@@ -1301,7 +1308,7 @@ public:
                                     .gap = 6.0f,
                                     .children = std::move(day_pills),
                                 }),
-                                text("Click any box to type exact time, or scroll with mouse wheel", {
+                                text(i18n::tr("Click any box to type exact time, or scroll with mouse wheel"), {
                                     .color = theme.disabled_text, .font_size = 11.0f,
                                 }),
                             },
@@ -1364,7 +1371,7 @@ public:
                         .justify_content = Justify::SpaceBetween,
                         .align_items = Align::Center,
                         .width = 100_pct,
-                        .children = {
+                        .children = maybeMirror({
                             column({
                                 .gap = 4.0f,
                                 .children = {
@@ -1393,9 +1400,9 @@ public:
                             row({
                                 .align_items = Align::Center,
                                 .gap = 10.0f,
-                                .children = std::move(right_controls),
+                                .children = maybeMirror(std::move(right_controls), i18n::is_rtl()),
                             }),
-                        },
+                        }, i18n::is_rtl()),
                     }),
                 })));
             }
@@ -1405,7 +1412,7 @@ public:
             items.push_back(row({
                 .gap = 14.0f,
                 .width = 100_pct,
-                .children = std::move(pair_cards),
+                .children = maybeMirror(std::move(pair_cards), i18n::is_rtl()),
             }));
         }
 
@@ -1456,17 +1463,17 @@ public:
                 row({
                     .align_items = Align::Center,
                     .gap = 28.0f,
-                    .children = {
-                        makeRoundBtn(sw_running_ ? "Lap" : "Reset",
+                    .children = maybeMirror({
+                        makeRoundBtn(sw_running_ ? i18n::tr("Lap") : i18n::tr("Reset"),
                                      dark ? 0x1EFFFFFF : 0x14000000,
                                      theme.text,
                                      [this]() { lapOrResetStopwatch(); }),
-                        makeRoundBtn(sw_running_ ? "Stop" : "Start",
+                        makeRoundBtn(sw_running_ ? i18n::tr("Stop") : i18n::tr("Start"),
                                      sw_running_ ? theme_colors::withAlpha(0xFFFF453A, 0.22f)
                                                  : theme_colors::withAlpha(0xFF34C759, 0.22f),
                                      sw_running_ ? 0xFFFF453A : 0xFF34C759,
                                      [this]() { toggleStopwatch(); }),
-                    },
+                    }, i18n::is_rtl()),
                 }),
             },
         });
@@ -1481,13 +1488,13 @@ public:
         }
 
         std::vector<WidgetPtr> lap_rows;
-        lap_rows.push_back(text("Laps", {
+        lap_rows.push_back(text(i18n::tr("Laps"), {
             .color = theme.disabled_text, .font_size = 13.0f, .font_weight = FontWeight::SemiBold,
         }));
         if (sw_laps_.empty()) {
             lap_rows.push_back(container({
                 .padding = StyleInsets::symmetric(24_px, 0_px),
-                .child = text("Press Start and tap Lap to record splits", {
+                .child = text(i18n::tr("Press Start and tap Lap to record splits"), {
                     .color = theme.disabled_text, .font_size = 13.0f,
                 }),
             }));
@@ -1505,11 +1512,11 @@ public:
                         .justify_content = Justify::SpaceBetween,
                         .align_items = Align::Center,
                         .width = 100_pct,
-                        .children = {
-                            text("Lap " + std::to_string(l.index), {.color = lc, .font_size = 13.5f, .font_weight = FontWeight::Medium}),
+                        .children = maybeMirror({
+                            text(i18n::tr("Lap ") + std::to_string(l.index), {.color = lc, .font_size = 13.5f, .font_weight = FontWeight::Medium}),
                             text(ClockEngine::formatStopwatch(l.lap_seconds), {.color = lc, .font_size = 14.0f, .font_weight = FontWeight::SemiBold}),
                             text(ClockEngine::formatStopwatch(l.total_seconds), {.color = theme.disabled_text, .font_size = 12.5f}),
-                        },
+                        }, i18n::is_rtl()),
                     }),
                 }));
                 lap_rows.push_back(container({
@@ -1524,22 +1531,25 @@ public:
             .color = dark ? theme_colors::withAlpha(theme.second_background, 0.55f) : 0xFFFFFFFF,
             .border_radius = BorderRadius::circular(16.0f),
             .border = Border(dark ? 0x1AFFFFFF : 0x12000000, 1.0f),
+            .clip_content = true,
+            .height = 100_pct,
             .padding = StyleInsets::all(18_px),
-            .child = column({
+            .child = scrollView(column({
                 .gap = 4.0f,
                 .width = 100_pct,
                 .children = std::move(lap_rows),
-            }),
+            })),
         }));
 
         return row({
             .align_items = Align::Start,
             .gap = 28.0f,
             .width = 100_pct,
-            .children = {
+            .height = 100_pct,
+            .children = maybeMirror({
                 container({.align = Alignment::Center, .width = 300_px, .child = left_panel}),
                 right_panel,
-            },
+            }, i18n::is_rtl()),
         });
     }
 
@@ -1603,8 +1613,8 @@ public:
                         .font_weight = FontWeight::Light,
                     }),
                     text(timer_finished_
-                             ? "Time's Up!"
-                             : (timer_running_ ? ("Ends at " + ClockEngine::formatEndTime(timer_rem_sec_)) : "Ready"),
+                             ? i18n::tr("Time's Up!")
+                             : (timer_running_ ? (i18n::tr("Ends at ") + ClockEngine::formatEndTime(timer_rem_sec_)) : i18n::tr("Ready")),
                          {
                              .color = timer_finished_ ? 0xFFFF453A : theme.disabled_text,
                              .font_size = 13.0f,
@@ -1636,7 +1646,7 @@ public:
             .border_radius = BorderRadius::circular(10.0f),
             .border = Border(timer_custom_open_ ? 0xFFFF9500 : (dark ? 0x26FFFFFF : 0x18000000), 1.0f),
             .padding = StyleInsets::symmetric(7_px, 14_px),
-            .child = text("Custom", {
+            .child = text(i18n::tr("Custom"), {
                 .color = timer_custom_open_ ? 0xFFFFFFFF : theme.text,
                 .font_size = 12.5f,
                 .font_weight = FontWeight::SemiBold,
@@ -1661,7 +1671,7 @@ public:
             row({
                 .align_items = Align::Center,
                 .gap = 8.0f,
-                .children = {
+                .children = maybeMirror({
                     makePreset("1m",  60),
                     makePreset("3m",  180),
                     makePreset("5m",  300),
@@ -1670,7 +1680,7 @@ public:
                     makePreset("30m", 1800),
                     makePreset("1h",  3600),
                     std::make_shared<GestureDetector>(custom_btn_gp),
-                },
+                }, i18n::is_rtl()),
             }),
         };
 
@@ -1719,7 +1729,7 @@ public:
                 .color = 0xFFFF9500,
                 .border_radius = BorderRadius::circular(10.0f),
                 .padding = StyleInsets::symmetric(9_px, 18_px),
-                .child = text("Set Timer", {.color = 0xFFFFFFFF, .font_size = 12.5f, .font_weight = FontWeight::SemiBold}),
+                .child = text(i18n::tr("Set Timer"), {.color = 0xFFFFFFFF, .font_size = 12.5f, .font_weight = FontWeight::SemiBold}),
             });
 
             timer_col_children.push_back(container({
@@ -1746,17 +1756,17 @@ public:
         timer_col_children.push_back(row({
             .align_items = Align::Center,
             .gap = 32.0f,
-            .children = {
-                makeRoundBtn("Reset",
+            .children = maybeMirror({
+                makeRoundBtn(i18n::tr("Reset"),
                              dark ? 0x1EFFFFFF : 0x14000000,
                              theme.text,
                              [this]() { resetTimer(); }),
-                makeRoundBtn(timer_finished_ ? "Done" : (timer_running_ ? "Pause" : "Start"),
+                makeRoundBtn(timer_finished_ ? i18n::tr("Done") : (timer_running_ ? i18n::tr("Pause") : i18n::tr("Start")),
                              timer_running_ ? theme_colors::withAlpha(0xFFFF9500, 0.22f)
                                             : theme_colors::withAlpha(0xFF34C759, 0.22f),
                              timer_running_ ? 0xFFFF9500 : 0xFF34C759,
                              [this]() { toggleTimer(); }),
-            },
+            }, i18n::is_rtl()),
         }));
 
         return container({
@@ -1796,7 +1806,12 @@ public:
             const float seg_w   = std::clamp((avail_w - 24.0f) / 4.0f, 84.0f, 108.0f);
 
             auto tab_switcher = std::make_shared<SovereignSegmentedControl>(
-                std::vector<std::string>{"World Clock", "Alarms", "Stopwatch", "Timers"},
+                std::vector<std::string>{
+                    i18n::tr("World Clock"),
+                    i18n::tr("Alarms"),
+                    i18n::tr("Stopwatch"),
+                    i18n::tr("Timers"),
+                },
                 current_tab_,
                 theme,
                 seg_w,
@@ -1836,14 +1851,14 @@ public:
                 .padding = StyleInsets::only(12_px, 22_px, 20_px, 22_px),
                 .child = std::make_shared<TabTransitionWidget>(
                     tab_anim_, tab_anim_dir_,
-                    scrollView(buildActiveTab(theme))),
+                    (current_tab_ == 2) ? buildActiveTab(theme) : scrollView(buildActiveTab(theme))),
             });
 
             return windowFrame(WindowFrameProps{
                 .content = body,
                 .titlebar_leading = buildHeaderLeading(theme),
                 .titlebar_title_widget = centered_tabs,
-                .title = "Clock",
+                .title = i18n::tr("Clock"),
                 .border_radius = theme.window_radius,
                 .border_color = theme.separator,
                 .border_width = 1.0f,

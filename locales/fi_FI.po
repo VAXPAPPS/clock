@@ -1,0 +1,140 @@
+# VAXP Clock — fi_FI
+msgid ""
+msgstr ""
+"Project-Id-Version: clock 0.1.0\n"
+"Language: fi_FI\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Clock"
+msgstr "Kello"
+
+msgid "VAXP Clock — Alarm"
+msgstr "VAXP Kello — Herätys"
+
+msgid "File"
+msgstr "Tiedosto"
+
+msgid "Add City / Alarm..."
+msgstr "Lisää kaupunki / herätys..."
+
+msgid "Edit Mode"
+msgstr "Muokkaustila"
+
+msgid "Quit"
+msgstr "Lopeta"
+
+msgid "View"
+msgstr "Näytä"
+
+msgid "World Clock"
+msgstr "Maailmankello"
+
+msgid "Alarms"
+msgstr "Herätykset"
+
+msgid "Stopwatch"
+msgstr "Sekuntikello"
+
+msgid "Timers"
+msgstr "Ajastimet"
+
+msgid "Theme: System"
+msgstr "Teema: Järjestelmä"
+
+msgid "Theme: Light"
+msgstr "Teema: Vaalea"
+
+msgid "Theme: Dark"
+msgstr "Teema: Tumma"
+
+msgid "Theme: Live Monet"
+msgstr "Teema: Live Monet"
+
+msgid "Wake Up"
+msgstr "Herätys"
+
+msgid "Weekdays"
+msgstr "Arkisin"
+
+msgid "Standup"
+msgstr "Aamupalaveri"
+
+msgid "Mon–Fri"
+msgstr "Ma–Pe"
+
+msgid "Wind Down"
+msgstr "Rentoutuminen"
+
+msgid "Every day"
+msgstr "Joka päivä"
+
+msgid "Edit"
+msgstr "Muokkaa"
+
+msgid "Done"
+msgstr "Valmis"
+
+msgid "Add City to World Clock"
+msgstr "Lisää kaupunki maailmankelloon"
+
+msgid "Stop Alarm"
+msgstr "Pysäytä herätys"
+
+msgid "Alarm Ringing — "
+msgstr "Herätys soi — "
+
+msgid "Alarm name..."
+msgstr "Herätyksen nimi..."
+
+msgid "Save Alarm"
+msgstr "Tallenna herätys"
+
+msgid "AM"
+msgstr "ap"
+
+msgid "PM"
+msgstr "ip"
+
+msgid "Click any box to type exact time, or scroll with mouse wheel"
+msgstr "Napsauta kenttää syöttääksesi tarkan ajan tai vieritä hiiren rullalla"
+
+msgid "Lap"
+msgstr "Kierros"
+
+msgid "Reset"
+msgstr "Nollaa"
+
+msgid "Stop"
+msgstr "Pysäytä"
+
+msgid "Start"
+msgstr "Käynnistä"
+
+msgid "Laps"
+msgstr "Kierrokset"
+
+msgid "Press Start and tap Lap to record splits"
+msgstr "Paina Käynnistä ja napauta Kierros tallentaaksesi väliajat"
+
+msgid "Lap "
+msgstr "Kierros "
+
+msgid "Time's Up!"
+msgstr "Aika loppui!"
+
+msgid "Ends at "
+msgstr "Päättyy klo "
+
+msgid "Ready"
+msgstr "Valmis"
+
+msgid "Custom"
+msgstr "Mukautettu"
+
+msgid "Set Timer"
+msgstr "Aseta ajastin"
+
+msgid "Pause"
+msgstr "Tauko"

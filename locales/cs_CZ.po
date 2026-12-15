@@ -1,0 +1,140 @@
+# VAXP Clock — cs_CZ
+msgid ""
+msgstr ""
+"Project-Id-Version: clock 0.1.0\n"
+"Language: cs_CZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Clock"
+msgstr "Hodiny"
+
+msgid "VAXP Clock — Alarm"
+msgstr "VAXP Hodiny — Budík"
+
+msgid "File"
+msgstr "Soubor"
+
+msgid "Add City / Alarm..."
+msgstr "Přidat město / budík..."
+
+msgid "Edit Mode"
+msgstr "Režim úprav"
+
+msgid "Quit"
+msgstr "Ukončit"
+
+msgid "View"
+msgstr "Zobrazení"
+
+msgid "World Clock"
+msgstr "Světový čas"
+
+msgid "Alarms"
+msgstr "Budíky"
+
+msgid "Stopwatch"
+msgstr "Stopky"
+
+msgid "Timers"
+msgstr "Časovače"
+
+msgid "Theme: System"
+msgstr "Motiv: Systémový"
+
+msgid "Theme: Light"
+msgstr "Motiv: Světlý"
+
+msgid "Theme: Dark"
+msgstr "Motiv: Tmavý"
+
+msgid "Theme: Live Monet"
+msgstr "Motiv: Živý Monet"
+
+msgid "Wake Up"
+msgstr "Budíček"
+
+msgid "Weekdays"
+msgstr "Pracovní dny"
+
+msgid "Standup"
+msgstr "Ranní porada"
+
+msgid "Mon–Fri"
+msgstr "Po–Pá"
+
+msgid "Wind Down"
+msgstr "Odpočinek"
+
+msgid "Every day"
+msgstr "Každý den"
+
+msgid "Edit"
+msgstr "Upravit"
+
+msgid "Done"
+msgstr "Hotovo"
+
+msgid "Add City to World Clock"
+msgstr "Přidat město do světového času"
+
+msgid "Stop Alarm"
+msgstr "Zastavit budík"
+
+msgid "Alarm Ringing — "
+msgstr "Budík zvoní — "
+
+msgid "Alarm name..."
+msgstr "Název budíku..."
+
+msgid "Save Alarm"
+msgstr "Uložit budík"
+
+msgid "AM"
+msgstr "AM"
+
+msgid "PM"
+msgstr "PM"
+
+msgid "Click any box to type exact time, or scroll with mouse wheel"
+msgstr "Kliknutím na pole zadejte přesný čas nebo použijte kolečko myši"
+
+msgid "Lap"
+msgstr "Kolo"
+
+msgid "Reset"
+msgstr "Vynulovat"
+
+msgid "Stop"
+msgstr "Zastavit"
+
+msgid "Start"
+msgstr "Spustit"
+
+msgid "Laps"
+msgstr "Kola"
+
+msgid "Press Start and tap Lap to record splits"
+msgstr "Stiskněte Spustit a klepnutím na Kolo zaznamenejte mezičasy"
+
+msgid "Lap "
+msgstr "Kolo "
+
+msgid "Time's Up!"
+msgstr "Čas vypršel!"
+
+msgid "Ends at "
+msgstr "Končí v "
+
+msgid "Ready"
+msgstr "Připraveno"
+
+msgid "Custom"
+msgstr "Vlastní"
+
+msgid "Set Timer"
+msgstr "Nastavit časovač"
+
+msgid "Pause"
+msgstr "Pozastavit"

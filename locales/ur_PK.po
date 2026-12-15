@@ -1,0 +1,140 @@
+# VAXP Clock — ur_PK
+msgid ""
+msgstr ""
+"Project-Id-Version: clock 0.1.0\n"
+"Language: ur_PK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Clock"
+msgstr "گھڑی"
+
+msgid "VAXP Clock — Alarm"
+msgstr "VAXP گھڑی — الارم"
+
+msgid "File"
+msgstr "فائل"
+
+msgid "Add City / Alarm..."
+msgstr "شہر / الارم شامل کریں..."
+
+msgid "Edit Mode"
+msgstr "ترمیم موڈ"
+
+msgid "Quit"
+msgstr "باہر نکلیں"
+
+msgid "View"
+msgstr "منظر"
+
+msgid "World Clock"
+msgstr "عالمی گھڑی"
+
+msgid "Alarms"
+msgstr "الارم"
+
+msgid "Stopwatch"
+msgstr "اسٹاپ واچ"
+
+msgid "Timers"
+msgstr "ٹائمرز"
+
+msgid "Theme: System"
+msgstr "تھیم: سسٹم"
+
+msgid "Theme: Light"
+msgstr "تھیم: روشن"
+
+msgid "Theme: Dark"
+msgstr "تھیم: تاریک"
+
+msgid "Theme: Live Monet"
+msgstr "تھیم: لائیو مونے"
+
+msgid "Wake Up"
+msgstr "جاگنے کا وقت"
+
+msgid "Weekdays"
+msgstr "کاروباری دن"
+
+msgid "Standup"
+msgstr "صبح کی میٹنگ"
+
+msgid "Mon–Fri"
+msgstr "پیر–جمعہ"
+
+msgid "Wind Down"
+msgstr "آرام کا وقت"
+
+msgid "Every day"
+msgstr "ہر روز"
+
+msgid "Edit"
+msgstr "ترمیم"
+
+msgid "Done"
+msgstr "مکمل"
+
+msgid "Add City to World Clock"
+msgstr "عالمی گھڑی میں شہر شامل کریں"
+
+msgid "Stop Alarm"
+msgstr "الارم بند کریں"
+
+msgid "Alarm Ringing — "
+msgstr "الارم بج رہا ہے — "
+
+msgid "Alarm name..."
+msgstr "الارم کا نام..."
+
+msgid "Save Alarm"
+msgstr "الارم محفوظ کریں"
+
+msgid "AM"
+msgstr "AM"
+
+msgid "PM"
+msgstr "PM"
+
+msgid "Click any box to type exact time, or scroll with mouse wheel"
+msgstr "درست وقت لکھنے کے لیے کسی بھی خانے پر کلک کریں، یا ماؤس وہیل سے اسکرول کریں"
+
+msgid "Lap"
+msgstr "لیپ"
+
+msgid "Reset"
+msgstr "ری سیٹ"
+
+msgid "Stop"
+msgstr "روکیں"
+
+msgid "Start"
+msgstr "شروع کریں"
+
+msgid "Laps"
+msgstr "لیپس"
+
+msgid "Press Start and tap Lap to record splits"
+msgstr "وقت ریکارڈ کرنے کے لیے شروع دبائیں اور لیپ پر ٹیپ کریں"
+
+msgid "Lap "
+msgstr "لیپ "
+
+msgid "Time's Up!"
+msgstr "وقت ختم!"
+
+msgid "Ends at "
+msgstr "ختم ہوگا "
+
+msgid "Ready"
+msgstr "تیار"
+
+msgid "Custom"
+msgstr "کسٹم"
+
+msgid "Set Timer"
+msgstr "ٹائمر سیٹ کریں"
+
+msgid "Pause"
+msgstr "وقفہ"

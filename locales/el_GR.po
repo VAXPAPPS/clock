@@ -1,0 +1,140 @@
+# VAXP Clock — el_GR
+msgid ""
+msgstr ""
+"Project-Id-Version: clock 0.1.0\n"
+"Language: el_GR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Clock"
+msgstr "Ρολόι"
+
+msgid "VAXP Clock — Alarm"
+msgstr "VAXP Ρολόι — Ξυπνητήρι"
+
+msgid "File"
+msgstr "Αρχείο"
+
+msgid "Add City / Alarm..."
+msgstr "Προσθήκη πόλης / ξυπνητηριού..."
+
+msgid "Edit Mode"
+msgstr "Λειτουργία επεξεργασίας"
+
+msgid "Quit"
+msgstr "Έξοδος"
+
+msgid "View"
+msgstr "Προβολή"
+
+msgid "World Clock"
+msgstr "Παγκόσμιο ρολόι"
+
+msgid "Alarms"
+msgstr "Ξυπνητήρια"
+
+msgid "Stopwatch"
+msgstr "Χρονόμετρο"
+
+msgid "Timers"
+msgstr "Χρονοδιακόπτες"
+
+msgid "Theme: System"
+msgstr "Θέμα: Συστήματος"
+
+msgid "Theme: Light"
+msgstr "Θέμα: Φωτεινό"
+
+msgid "Theme: Dark"
+msgstr "Θέμα: Σκοτεινό"
+
+msgid "Theme: Live Monet"
+msgstr "Θέμα: Ζωντανό Monet"
+
+msgid "Wake Up"
+msgstr "Ξύπνημα"
+
+msgid "Weekdays"
+msgstr "Καθημερινές"
+
+msgid "Standup"
+msgstr "Πρωινή συνάντηση"
+
+msgid "Mon–Fri"
+msgstr "Δευ–Παρ"
+
+msgid "Wind Down"
+msgstr "Χαλάρωση"
+
+msgid "Every day"
+msgstr "Κάθε μέρα"
+
+msgid "Edit"
+msgstr "Επεξεργασία"
+
+msgid "Done"
+msgstr "Τέλος"
+
+msgid "Add City to World Clock"
+msgstr "Προσθήκη πόλης στο παγκόσμιο ρολόι"
+
+msgid "Stop Alarm"
+msgstr "Διακοπή ξυπνητηριού"
+
+msgid "Alarm Ringing — "
+msgstr "Το ξυπνητήρι χτυπά — "
+
+msgid "Alarm name..."
+msgstr "Όνομα ξυπνητηριού..."
+
+msgid "Save Alarm"
+msgstr "Αποθήκευση ξυπνητηριού"
+
+msgid "AM"
+msgstr "ΠΜ"
+
+msgid "PM"
+msgstr "ΜΜ"
+
+msgid "Click any box to type exact time, or scroll with mouse wheel"
+msgstr "Κάντε κλικ σε οποιοδήποτε πλαίσιο για να πληκτρολογήσετε ακριβή ώρα ή κυλήστε με το ποντίκι"
+
+msgid "Lap"
+msgstr "Γύρος"
+
+msgid "Reset"
+msgstr "Επαναφορά"
+
+msgid "Stop"
+msgstr "Διακοπή"
+
+msgid "Start"
+msgstr "Έναρξη"
+
+msgid "Laps"
+msgstr "Γύροι"
+
+msgid "Press Start and tap Lap to record splits"
+msgstr "Πατήστε Έναρξη και Γύρος για καταγραφή ενδιάμεσων χρόνων"
+
+msgid "Lap "
+msgstr "Γύρος "
+
+msgid "Time's Up!"
+msgstr "Ο χρόνος έληξε!"
+
+msgid "Ends at "
+msgstr "Λήγει στις "
+
+msgid "Ready"
+msgstr "Έτοιμο"
+
+msgid "Custom"
+msgstr "Προσαρμοσμένο"
+
+msgid "Set Timer"
+msgstr "Ρύθμιση χρονοδιακόπτη"
+
+msgid "Pause"
+msgstr "Παύση"

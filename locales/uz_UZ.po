@@ -1,0 +1,140 @@
+# VAXP Clock — uz_UZ
+msgid ""
+msgstr ""
+"Project-Id-Version: clock 0.1.0\n"
+"Language: uz_UZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Clock"
+msgstr "Soat"
+
+msgid "VAXP Clock — Alarm"
+msgstr "VAXP Soat — Budilnik"
+
+msgid "File"
+msgstr "Fayl"
+
+msgid "Add City / Alarm..."
+msgstr "Shahar / budilnik qo'shish..."
+
+msgid "Edit Mode"
+msgstr "Tahrirlash rejimi"
+
+msgid "Quit"
+msgstr "Chiqish"
+
+msgid "View"
+msgstr "Ko'rinish"
+
+msgid "World Clock"
+msgstr "Jahon soati"
+
+msgid "Alarms"
+msgstr "Budilniklar"
+
+msgid "Stopwatch"
+msgstr "Sekundomer"
+
+msgid "Timers"
+msgstr "Taymerlar"
+
+msgid "Theme: System"
+msgstr "Mavzu: Tizim"
+
+msgid "Theme: Light"
+msgstr "Mavzu: Yorug'"
+
+msgid "Theme: Dark"
+msgstr "Mavzu: Qorong'i"
+
+msgid "Theme: Live Monet"
+msgstr "Mavzu: Jonli Monet"
+
+msgid "Wake Up"
+msgstr "Uyg'onish"
+
+msgid "Weekdays"
+msgstr "Ish kunlari"
+
+msgid "Standup"
+msgstr "Ertalabki yig'ilish"
+
+msgid "Mon–Fri"
+msgstr "Du–Ju"
+
+msgid "Wind Down"
+msgstr "Dam olish"
+
+msgid "Every day"
+msgstr "Har kuni"
+
+msgid "Edit"
+msgstr "Tahrirlash"
+
+msgid "Done"
+msgstr "Tayyor"
+
+msgid "Add City to World Clock"
+msgstr "Jahon soatiga shahar qo'shish"
+
+msgid "Stop Alarm"
+msgstr "Budilnikni to'xtatish"
+
+msgid "Alarm Ringing — "
+msgstr "Budilnik chalinmoqda — "
+
+msgid "Alarm name..."
+msgstr "Budilnik nomi..."
+
+msgid "Save Alarm"
+msgstr "Budilnikni saqlash"
+
+msgid "AM"
+msgstr "AM"
+
+msgid "PM"
+msgstr "PM"
+
+msgid "Click any box to type exact time, or scroll with mouse wheel"
+msgstr "Aniq vaqtni kiritish uchun istalgan katakni bosing yoki sichqoncha g'ildiragini aylantiring"
+
+msgid "Lap"
+msgstr "Davra"
+
+msgid "Reset"
+msgstr "Tiklash"
+
+msgid "Stop"
+msgstr "To'xtatish"
+
+msgid "Start"
+msgstr "Boshlash"
+
+msgid "Laps"
+msgstr "Davralar"
+
+msgid "Press Start and tap Lap to record splits"
+msgstr "Vaqtlarni yozib olish uchun Boshlash va Davra tugmalarini bosing"
+
+msgid "Lap "
+msgstr "Davra "
+
+msgid "Time's Up!"
+msgstr "Vaqt tugadi!"
+
+msgid "Ends at "
+msgstr "Tugash vaqti: "
+
+msgid "Ready"
+msgstr "Tayyor"
+
+msgid "Custom"
+msgstr "Maxsus"
+
+msgid "Set Timer"
+msgstr "Taymer o'rnatish"
+
+msgid "Pause"
+msgstr "Pauza"

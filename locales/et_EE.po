@@ -1,0 +1,140 @@
+# VAXP Clock — et_EE
+msgid ""
+msgstr ""
+"Project-Id-Version: clock 0.1.0\n"
+"Language: et_EE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Clock"
+msgstr "Kell"
+
+msgid "VAXP Clock — Alarm"
+msgstr "VAXP Kell — Äratus"
+
+msgid "File"
+msgstr "Fail"
+
+msgid "Add City / Alarm..."
+msgstr "Lisa linn / äratus..."
+
+msgid "Edit Mode"
+msgstr "Redigeerimisrežiim"
+
+msgid "Quit"
+msgstr "Välju"
+
+msgid "View"
+msgstr "Vaade"
+
+msgid "World Clock"
+msgstr "Maailmakell"
+
+msgid "Alarms"
+msgstr "Äratused"
+
+msgid "Stopwatch"
+msgstr "Stopper"
+
+msgid "Timers"
+msgstr "Taimerid"
+
+msgid "Theme: System"
+msgstr "Teema: Süsteemne"
+
+msgid "Theme: Light"
+msgstr "Teema: Hele"
+
+msgid "Theme: Dark"
+msgstr "Teema: Tume"
+
+msgid "Theme: Live Monet"
+msgstr "Teema: Live Monet"
+
+msgid "Wake Up"
+msgstr "Äratus"
+
+msgid "Weekdays"
+msgstr "Tööpäevad"
+
+msgid "Standup"
+msgstr "Hommikune koosolek"
+
+msgid "Mon–Fri"
+msgstr "E–R"
+
+msgid "Wind Down"
+msgstr "Lõõgastus"
+
+msgid "Every day"
+msgstr "Iga päev"
+
+msgid "Edit"
+msgstr "Muuda"
+
+msgid "Done"
+msgstr "Valmis"
+
+msgid "Add City to World Clock"
+msgstr "Lisa linn maailmakella"
+
+msgid "Stop Alarm"
+msgstr "Peata äratus"
+
+msgid "Alarm Ringing — "
+msgstr "Äratus heliseb — "
+
+msgid "Alarm name..."
+msgstr "Äratuse nimi..."
+
+msgid "Save Alarm"
+msgstr "Salvesta äratus"
+
+msgid "AM"
+msgstr "AM"
+
+msgid "PM"
+msgstr "PM"
+
+msgid "Click any box to type exact time, or scroll with mouse wheel"
+msgstr "Täpse aja sisestamiseks klõpsake mis tahes kasti või kerige hiireratta abil"
+
+msgid "Lap"
+msgstr "Ring"
+
+msgid "Reset"
+msgstr "Lähtesta"
+
+msgid "Stop"
+msgstr "Peata"
+
+msgid "Start"
+msgstr "Alusta"
+
+msgid "Laps"
+msgstr "Ringid"
+
+msgid "Press Start and tap Lap to record splits"
+msgstr "Vaheaegade salvestamiseks vajutage Alusta ja Ring"
+
+msgid "Lap "
+msgstr "Ring "
+
+msgid "Time's Up!"
+msgstr "Aeg on läbi!"
+
+msgid "Ends at "
+msgstr "Lõpeb kell "
+
+msgid "Ready"
+msgstr "Valmis"
+
+msgid "Custom"
+msgstr "Kohandatud"
+
+msgid "Set Timer"
+msgstr "Määra taimer"
+
+msgid "Pause"
+msgstr "Paus"
